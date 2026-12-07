@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -71,14 +74,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../images/responsible-logo-white.png" rel="icon" type="image/png">
 <script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-bc9b1661f0d4ba9ec9d33e8547592532.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-921d7430c67b9083f17cd6f1a3cb037d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -257,16 +261,14 @@ document.addEventListener("DOMContentLoaded", function () {
 <meta property="og:image:width" content="1186">
 <meta name="twitter:title" content="Top 500 Novels Metadata Analysis – Responsible Datasets in Context">
 <meta name="twitter:image" content="https://www.responsible-datasets-in-context.com/posts/top-500-novels/exercises/Metadata_Analysis_files/figure-html/cell-5-output-1.png">
-<meta name="twitter:image-height" content="864">
-<meta name="twitter:image-width" content="1186">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../../index.html" class="navbar-brand navbar-brand-logo">
@@ -277,8 +279,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <span class="navbar-title">Responsible Datasets in Context</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -327,6 +328,7 @@ document.addEventListener("DOMContentLoaded", function () {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -361,7 +363,7 @@ document.addEventListener("DOMContentLoaded", function () {
         
     <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="Metadata_Analysis.ipynb" download="Metadata_Analysis.ipynb"><i class="bi bi-journal-code"></i>Jupyter</a></li></ul></div></div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -372,7 +374,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <section id="by-aashna-sheth" class="level3">
 <h3 class="anchored" data-anchor-id="by-aashna-sheth">By Aashna Sheth</h3>
 <p>Let’s start by reading our data into a pandas dataframe. A pandas dataframe is a structure used to hold file data. This structure has efficient methods used for manipulating and visualizing data.</p>
-<div id="5fe9c7c5" class="cell" data-execution_count="1">
+<div id="3ad81538" class="cell" data-execution_count="1">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -383,7 +385,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 <p>Now, we can answer various questions using this structure, which we’ve named <code>df</code>.</p>
 <p>For example, let’s look at counts related to author gender and name.</p>
-<div id="8d7a29ff" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:209}}" data-execution_count="2">
+<div id="f426cca6" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:209}}" data-execution_count="2">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"author_gender"</span>].value_counts(dropna<span class="op">=</span><span class="va">False</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -397,7 +399,7 @@ Name: count, dtype: int64</code></pre>
 </div>
 <p>We see that about 70% of authors on the list are male and 30% are female.</p>
 <p>Some authors appear multiple times on the list. Let’s see which authors are most represented in the list.</p>
-<div id="be8f7bde" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:429}}" data-execution_count="3">
+<div id="f9bbd28d" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:429}}" data-execution_count="3">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"author"</span>].value_counts(dropna<span class="op">=</span><span class="va">False</span>).head(<span class="dv">10</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -406,19 +408,19 @@ Name: count, dtype: int64</code></pre>
 <pre><code>author
 John Grisham            19
 Charles Dickens         15
-C.S. Lewis               8
 John Steinbeck           8
-Laura Ingalls Wilder     7
+C.S. Lewis               8
 Stephen King             7
 Nicholas Sparks          7
+Laura Ingalls Wilder     7
 J.K. Rowling             7
-Dan Brown                5
+Ernest Hemingway         5
 James Patterson          5
 Name: count, dtype: int64</code></pre>
 </div>
 </div>
 <p>Next, we can delve into some visualization work to understand where authors are from and what timeframe of publication is most represented in the top 500 list.</p>
-<div id="0e010717" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:451}}" data-execution_count="4">
+<div id="b5cc9f77" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:451}}" data-execution_count="4">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -437,7 +439,7 @@ Name: count, dtype: int64</code></pre>
 </div>
 </div>
 <p>We can see that most books on the list were published between 1950 and 2000. Let’s take a look at information about the oldest and newest books on the list.</p>
-<div id="17b17aa7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:375}}" data-execution_count="5">
+<div id="fe107a5a" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:375}}" data-execution_count="5">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> IPython.display <span class="im">import</span> display</span>
@@ -603,7 +605,7 @@ Name: count, dtype: int64</code></pre>
 </div>
 </div>
 <p>Let’s take a look at where the authors are from!</p>
-<div id="0a6378fd" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:272}}" data-execution_count="6">
+<div id="354951c1" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:272}}" data-execution_count="6">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"author_nationality"</span>].value_counts().head(<span class="dv">5</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -621,7 +623,7 @@ Name: count, dtype: int64</code></pre>
 <hr>
 <p>Finally, let’s unpack the differences between the Goodreads ratings and the top 500 ratings. First, we should think about how we want to compare the two lists. Given that we have listed rankings by average rating and number of ratings, which metric would be better to use? Would we want to create another metric?</p>
 <p>For our purposes, we decided to use number of ratings, instead of average rating, as OCLC measures popularity by number of holdings, not how much patrons say they enjoy reading the books.</p>
-<div id="e203db78" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="7">
+<div id="5b18ea80" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="7">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> top_5_comparison(col_name):</span>
@@ -662,7 +664,7 @@ Name: count, dtype: int64</code></pre>
 </div>
 </div>
 <p>Above you can see that the Goodreads rankings and the top 500 rankings aren’t very aligned! What factors affect popularity on Goodreads compared to OCLC?</p>
-<div id="ab53d90e" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="8">
+<div id="4e5fd81b" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="8">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> math</span>
@@ -691,1010 +693,511 @@ Name: count, dtype: int64</code></pre>
 <div class="cell-output cell-output-stdout">
 <div class="ansi-escaped-output">
 <pre><span class="ansi-red-fg"> ▼ -210 Don Quixote
-
 </span><span class="ansi-red-fg"> ▼ -131 Alice's Adventures in Wonderland
-
 </span><span class="ansi-red-fg"> ▼ -65 The Adventures of Huckleberry Finn
-
 </span><span class="ansi-red-fg"> ▼ -84 The Adventures of Tom Sawyer
-
 </span><span class="ansi-red-fg"> ▼ -140 Treasure Island
-
 </span><span class="ansi-red-fg"> ▼ -2 Pride and Prejudice
-
 </span><span class="ansi-red-fg"> ▼ -39 Wuthering Heights
-
 </span><span class="ansi-red-fg"> ▼ -32 Jane Eyre
-
 </span><span class="ansi-red-fg"> ▼ -125 Moby Dick
-
 </span><span class="ansi-red-fg"> ▼ -85 The Scarlet Letter
-
 </span><span class="ansi-red-fg"> ▼ -197 Gulliver's Travels
-
 </span><span class="ansi-red-fg"> ▼ -266 The Pilgrim's Progress
-
 </span><span class="ansi-red-fg"> ▼ -85 A Christmas Carol
-
 </span><span class="ansi-red-fg"> ▼ -214 David Copperfield
-
 </span><span class="ansi-red-fg"> ▼ -71 A Tale of Two Cities
-
 </span><span class="ansi-red-fg"> ▼ -22 Little Women
-
 </span><span class="ansi-red-fg"> ▼ -86 Great Expectations
-
 </span><span class="ansi-green-fg"> ▲ +8 The Hobbit, or, There and Back Again
-
 </span><span class="ansi-red-fg"> ▼ -35 Frankenstein, or, the Modern Prometheus
-
 </span><span class="ansi-red-fg"> ▼ -149 Oliver Twist
-
 </span><span class="ansi-red-fg"> ▼ -209 Uncle Tom's Cabin
-
 </span><span class="ansi-red-fg"> ▼ -72 Crime and Punishment
-
 </span><span class="ansi-red-fg"> ▼ -159 Madame Bovary: Patterns of Provincial life
-
 </span><span class="ansi-red-fg"> ▼ -69 The Return of the King
-
 </span><span class="ansi-red-fg"> ▼ -42 Dracula
-
 </span><span class="ansi-red-fg"> ▼ -160 The Three Musketeers
-
 </span><span class="ansi-red-fg"> ▼ -16 Brave New World
-
 </span><span class="ansi-red-fg"> ▼ -155 War and Peace
-
 </span><span class="ansi-green-fg"> ▲ +25 To Kill a Mockingbird
-
 </span><span class="ansi-red-fg"> ▼ -122 The Wizard of Oz
-
 </span><span class="ansi-red-fg"> ▼ -73 Les Misérables
-
 </span><span class="ansi-red-fg"> ▼ -43 The Secret Garden
-
 </span><span class="ansi-green-fg"> ▲ +21 Animal Farm
-
 </span><span class="ansi-green-fg"> ▲ +29 The Great Gatsby
-
 </span><span class="ansi-red-fg"> ▼ -4 The Little Prince
-
 </span><span class="ansi-red-fg"> ▼ -124 The Call of the Wild
-
 </span><span class="ansi-red-fg"> ▼ -444 20,000 Leagues Under the Sea
-
 </span><span class="ansi-red-fg"> ▼ -59 Anna Karenina
-
 </span><span class="ansi-red-fg"> ▼ -193 The Wind in the Willows
-
 </span><span class="ansi-red-fg"> ▼ -17 The Picture of Dorian Gray
-
 </span><span class="ansi-red-fg"> ▼ -50 The Grapes of Wrath
-
 </span><span class="ansi-red-fg"> ▼ -32 Sense and Sensibility
-
 </span><span class="ansi-red-fg"> ▼ -279 The Last of the Mohicans
-
 </span><span class="ansi-red-fg"> ▼ -159 Tess of the d'Urbervilles
-
 </span><span class="ansi-green-fg"> ▲ +44 Harry Potter and the Sorcerer's Stone
-
 </span><span class="ansi-red-fg"> ▼ -193 Heidi
-
 </span><span class="ansi-red-fg"> ▼ -242 Ulysses
-
 </span><span class="ansi-red-fg"> ▼ -192 The Complete Sherlock Holmes
-
 </span><span class="ansi-red-fg"> ▼ -41 The Count of Monte Cristo
-
 </span><span class="ansi-red-fg"> ▼ -27 The Old Man and the Sea
-
 </span><span class="ansi-green-fg"> ▲ +22 The Lion, the Witch, and the Wardrobe
-
 </span><span class="ansi-red-fg"> ▼ -184 The Hunchback of Notre Dame
-
 </span><span class="ansi-red-fg"> ▼ -293 Pinocchio
-
 </span><span class="ansi-red-fg"> ▼ -28 One Hundred Years of Solitude
-
 </span><span class="ansi-red-fg"> ▼ -274 Ivanhoe
-
 </span><span class="ansi-red-fg"> ▼ -259 The Red Badge of Courage
-
 </span><span class="ansi-red-fg"> ▼ -24 Anne of Green Gables
-
 </span><span class="ansi-red-fg"> ▼ -146 Black Beauty
-
 </span><span class="ansi-red-fg"> ▼ -120 Peter Pan
-
 </span><span class="ansi-red-fg"> ▼ -127 A Farewell to Arms
-
 </span><span class="ansi-red-fg"> ▼ -349 The House of the Seven Gables
-
 </span><span class="ansi-green-fg"> ▲ +35 Lord of the Flies
-
 </span><span class="ansi-red-fg"> ▼ -233 The Prince and the Pauper
-
 </span><span class="ansi-red-fg"> ▼ -209 A Portrait of the Artist as a Young Man
-
 </span><span class="ansi-red-fg"> ▼ -367 Lord Jim
-
 </span><span class="ansi-green-fg"> ▲ +55 Harry Potter and the Chamber of Secrets
-
 </span><span class="ansi-red-fg"> ▼ -287 The Red &amp; the Black
-
 </span><span class="ansi-red-fg"> ▼ -11 The Stranger
-
 </span><span class="ansi-red-fg"> ▼ -116 The Trial
-
 </span><span class="ansi-red-fg"> ▼ -224 Lady Chatterley's Lover
-
 </span><span class="ansi-red-fg"> ▼ -298 Kidnapped: The Adventures of David Balfour
-
 </span><span class="ansi-green-fg"> ▲ +56 The Catcher in the Rye
-
 </span><span class="ansi-green-fg"> ▲ +38 Fahrenheit 451
-
 </span><span class="ansi-red-fg"> ▼ -164 A Journey to the Center of the Earth
-
 </span><span class="ansi-red-fg"> ▼ -213 Vanity Fair
-
 </span><span class="ansi-red-fg"> ▼ -75 All Quiet on the Western Front
-
 </span><span class="ansi-green-fg"> ▲ +6 Gone with the Wind
-
 </span><span class="ansi-red-fg"> ▼ -201 My Ántonia
-
 </span><span class="ansi-green-fg"> ▲ +47 Of Mice and Men
-
 </span><span class="ansi-red-fg"> ▼ -405 The Vicar of Wakefield
-
 </span><span class="ansi-red-fg"> ▼ -235 A Connecticut Yankee in King Arthur's Court
-
 </span><span class="ansi-red-fg"> ▼ -164 White Fang
-
 </span><span class="ansi-red-fg"> ▼ -255 Fathers and Sons
-
 </span><span class="ansi-red-fg"> ▼ -242 Doctor Zhivago
-
 </span><span class="ansi-red-fg"> ▼ -324 The Decameron
-
 </span><span class="ansi-green-fg"> ▲ +79 Nineteen Eighty-Four
-
 </span><span class="ansi-red-fg"> ▼ -187 The Jungle
-
 </span><span class="ansi-green-fg"> ▲ +51 The Da Vinci Code
-
 </span><span class="ansi-red-fg"> ▼ -26 Persuasion
-
 </span><span class="ansi-red-fg"> ▼ -88 Mansfield Park
-
 </span><span class="ansi-red-fg"> ▼ -114 Candide
-
 </span><span class="ansi-red-fg"> ▼ -107 For Whom the Bell Tolls
-
 </span><span class="ansi-red-fg"> ▼ -178 Far from the Madding Crowd
-
 </span><span class="ansi-green-fg"> ▲ +66 The Fellowship of the Ring
-
 </span><span class="ansi-red-fg"> ▼ -319 The Return of the Native
-
 </span><span class="ansi-red-fg"> ▼ -294 Sons and Lovers
-
 </span><span class="ansi-green-fg"> ▲ +52 Charlotte's Web
-
 </span><span class="ansi-red-fg"> ▼ -214 The Swiss Family Robinson
-
 </span><span class="ansi-red-fg"> ▼ -210 Bleak House
-
 </span><span class="ansi-red-fg"> ▼ -278 Père Goriot
-
 </span><span class="ansi-red-fg"> ▼ -252 Utopia
-
 </span><span class="ansi-red-fg"> ▼ -327 The History of Tom Jones, a Foundling
-
 </span><span class="ansi-green-fg"> ▲ +94 Harry Potter and the Prisoner of Azkaban
-
 </span><span class="ansi-red-fg"> ▼ -314 Kim
-
 </span><span class="ansi-red-fg"> ▼ -150 The Sound and the Fury
-
 </span><span class="ansi-green-fg"> ▲ +92 Harry Potter and the Goblet of Fire
-
 </span><span class="ansi-red-fg"> ▼ -278 The Mill on the Floss
-
 </span><span class="ansi-green-fg"> ▲ +36 A Wrinkle in Time
-
 </span><span class="ansi-red-fg"> ▼ -72 The Hound of the Baskervilles
-
 </span><span class="ansi-green-fg"> ▲ +27 The Two Towers
-
 </span><span class="ansi-red-fg"> ▼ -78 The War of the Worlds
-
 </span><span class="ansi-red-fg"> ▼ -152 Middlemarch
-
 </span><span class="ansi-red-fg"> ▼ -146 The Age of Innocence
-
 </span><span class="ansi-red-fg"> ▼ -6 The Color Purple
-
 </span><span class="ansi-red-fg"> ▼ -50 Northanger Abbey
-
 </span><span class="ansi-red-fg"> ▼ -24 East of Eden
-
 </span><span class="ansi-red-fg"> ▼ -45 On the Road
-
 </span><span class="ansi-green-fg"> ▲ +19 Catch-22
-
 </span><span class="ansi-red-fg"> ▼ -105 Around the World in Eighty Days
-
 </span><span class="ansi-red-fg"> ▼ -244 Hard Times
-
 </span><span class="ansi-red-fg"> ▼ -37 Beloved
-
 </span><span class="ansi-red-fg"> ▼ -71 Mrs. Dalloway
-
 </span><span class="ansi-red-fg"> ▼ -131 To the Lighthouse
-
 </span><span class="ansi-red-fg"> ▼ -14 The Magician's Nephew
-
 </span><span class="ansi-green-fg"> ▲ +108 Harry Potter and the Order of the Phoenix
-
 </span><span class="ansi-red-fg"> ▼ -29 The Sun Also Rises
-
 </span><span class="ansi-red-fg"> ▼ -96 The Good Earth
-
 </span><span class="ansi-red-fg"> ▼ -212 Silas Marner
-
 </span><span class="ansi-red-fg"> ▼ -15 Love in the Time of Cholera
-
 </span><span class="ansi-green-fg"> ▲ +5 Rebecca
-
 </span><span class="ansi-red-fg"> ▼ -230 Jude the Obscure
-
 </span><span class="ansi-green-fg"> ▲ +129 Twilight
-
 </span><span class="ansi-red-fg"> ▼ -215 A Passage to India
-
 </span><span class="ansi-red-fg"> ▼ -84 The Plague
-
 </span><span class="ansi-red-fg"> ▼ -266 Nicholas Nickleby
-
 </span><span class="ansi-red-fg"> ▼ -93 The Pearl
-
 </span><span class="ansi-red-fg"> ▼ -155 Ethan Frome
-
 </span><span class="ansi-red-fg"> ▼ -339 The Tale of Genji
-
 </span><span class="ansi-green-fg"> ▲ +105 The Giver
-
 </span><span class="ansi-green-fg"> ▲ +116 The Alchemist
-
 </span><span class="ansi-red-fg"> ▼ -146 The Strange Case of Dr. Jekyll and Mr. Hyde
-
 </span><span class="ansi-red-fg"> ▼ -52 Robinson Crusoe
-
 </span><span class="ansi-red-fg"> ▼ -138 Tender is the Night
-
 </span><span class="ansi-red-fg"> ▼ -112 The Idiot
-
 </span><span class="ansi-red-fg"> ▼ -22 Hatchet
-
 </span><span class="ansi-green-fg"> ▲ +124 The Kite Runner
-
 </span><span class="ansi-green-fg"> ▲ +36 One Flew Over the Cuckoo's Nest
-
 </span><span class="ansi-red-fg"> ▼ -199 The Portrait of a Lady
-
 </span><span class="ansi-green-fg"> ▲ +84 The Outsiders
-
 </span><span class="ansi-red-fg"> ▼ -272 Ben-Hur
-
 </span><span class="ansi-red-fg"> ▼ -222 The Mayor of Casterbridge
-
 </span><span class="ansi-red-fg"> ▼ -204 Cry, The Beloved Country
-
 </span><span class="ansi-red-fg"> ▼ -53 The Last Battle
-
 </span><span class="ansi-red-fg"> ▼ -308 Captains Courageous
-
 </span><span class="ansi-red-fg"> ▼ -219 The Castle
-
 </span><span class="ansi-green-fg"> ▲ +76 The Metamorphosis
-
 </span><span class="ansi-red-fg"> ▼ -237 The Magic Mountain (Der Zauberberg)
-
 </span><span class="ansi-green-fg"> ▲ +10 James and the Giant Peach
-
 </span><span class="ansi-red-fg"> ▼ -18 The Horse and His Boy
-
 </span><span class="ansi-green-fg"> ▲ +140 Angels &amp; Demons
-
 </span><span class="ansi-green-fg"> ▲ +12 The Voyage of the Dawn Treader
-
 </span><span class="ansi-green-fg"> ▲ +77 The Bell Jar
-
 </span><span class="ansi-red-fg"> ▼ -268 Women in Love
-
 </span><span class="ansi-red-fg"> ▼ -279 The Yearling
-
 </span><span class="ansi-red-fg"> ▼ -223 O Pioneers!
-
 </span><span class="ansi-green-fg"> ▲ +125 The Handmaid's Tale
-
 </span><span class="ansi-red-fg"> ▼ -165 The Moonstone
-
 </span><span class="ansi-red-fg"> ▼ -292 The Old Curiosity Shop
-
 </span><span class="ansi-red-fg"> ▼ -229 Little Dorrit
-
 </span><span class="ansi-green-fg"> ▲ +14 Prince Caspian: The Return to Narnia
-
 </span><span class="ansi-red-fg"> ▼ -237 Sister Carrie
-
 </span><span class="ansi-red-fg"> ▼ -26 The Silver Chair
-
 </span><span class="ansi-green-fg"> ▲ +171 The Hunger Games
-
 </span><span class="ansi-red-fg"> ▼ -183 This Side of Paradise
-
 </span><span class="ansi-red-fg"> ▼ -282 Eugénie Grandet
-
 </span><span class="ansi-red-fg"> ▼ -206 Of Human Bondage
-
 </span><span class="ansi-red-fg"> ▼ -320 Dream of the Red Chamber
-
 </span><span class="ansi-green-fg"> ▲ +127 Life of Pi
-
 </span><span class="ansi-green-fg"> ▲ +166 Harry Potter and the Deathly Hallows
-
 </span><span class="ansi-red-fg"> ▼ -68 Invisible Man
-
 </span><span class="ansi-red-fg"> ▼ -70 Steppenwolf
-
 </span><span class="ansi-red-fg"> ▼ -104 The Sorrows of Young Werther
-
 </span><span class="ansi-green-fg"> ▲ +46 Bridge to Terabithia
-
 </span><span class="ansi-red-fg"> ▼ -60 The Invisible Man
-
 </span><span class="ansi-green-fg"> ▲ +112 Holes
-
 </span><span class="ansi-green-fg"> ▲ +81 Siddhartha
-
 </span><span class="ansi-green-fg"> ▲ +37 A Tree Grows in Brooklyn
-
 </span><span class="ansi-red-fg"> ▼ -94 Through the Looking-Glass, and What Alice Found There
-
 </span><span class="ansi-green-fg"> ▲ +66 In Cold Blood
-
 </span><span class="ansi-red-fg"> ▼ -25 The House of the Spirits
-
 </span><span class="ansi-red-fg"> ▼ -259 Adam Bede
-
 </span><span class="ansi-red-fg"> ▼ -280 The Betrothed
-
 </span><span class="ansi-green-fg"> ▲ +162 The Book Thief
-
 </span><span class="ansi-green-fg"> ▲ +14 Their Eyes Were Watching God
-
 </span><span class="ansi-red-fg"> ▼ -106 One Day in the Life of Ivan Denisovich
-
 </span><span class="ansi-red-fg"> ▼ -239 The Sea Wolf
-
 </span><span class="ansi-green-fg"> ▲ +182 Catching Fire
-
 </span><span class="ansi-red-fg"> ▼ -97 Roll of Thunder, Hear My Cry
-
 </span><span class="ansi-red-fg"> ▼ -220 Death Comes for the Archbishop
-
 </span><span class="ansi-red-fg"> ▼ -123 The House of Mirth
-
 </span><span class="ansi-red-fg"> ▼ -174 Light in August
-
 </span><span class="ansi-red-fg"> ▼ -237 The Pickwick Papers
-
 </span><span class="ansi-red-fg"> ▼ -292 Remembrance of Things Past
-
 </span><span class="ansi-red-fg"> ▼ -295 Barchester Towers and the Warden
-
 </span><span class="ansi-red-fg"> ▼ -219 The Bridge of San Luis Rey
-
 </span><span class="ansi-green-fg"> ▲ +176 The Help
-
 </span><span class="ansi-green-fg"> ▲ +80 Murder on the Orient Express
-
 </span><span class="ansi-green-fg"> ▲ +172 The Lovely Bones
-
 </span><span class="ansi-red-fg"> ▼ -171 The Appeal
-
 </span><span class="ansi-red-fg"> ▼ -261 Dombey And Son
-
 </span><span class="ansi-green-fg"> ▲ +149 Slaughterhouse-Five
-
 </span><span class="ansi-red-fg"> ▼ -209 An American Tragedy
-
 </span><span class="ansi-red-fg"> ▼ -9 The Bluest Eye
-
 </span><span class="ansi-green-fg"> ▲ +1 Little House In the Big Woods
-
 </span><span class="ansi-red-fg"> ▼ -22 Pippi Longstocking
-
 </span><span class="ansi-red-fg"> ▼ -201 Germinal
-
 </span><span class="ansi-red-fg"> ▼ -89 The Heart Is a Lonely Hunter
-
 </span><span class="ansi-red-fg"> ▼ -52 The Woman In White
-
 </span><span class="ansi-red-fg"> ▼ -183 Absalom, Absalom!
-
 </span><span class="ansi-red-fg"> ▼ -111 A Painted House
-
 </span><span class="ansi-green-fg"> ▲ +200 The Girl With the Dragon Tattoo
-
 </span><span class="ansi-red-fg"> ▼ -31 A Room With a View
-
 </span><span class="ansi-green-fg"> ▲ +76 Watership Down
-
 </span><span class="ansi-green-fg"> ▲ +182 Memoirs of a Geisha
-
 </span><span class="ansi-red-fg"> ▼ -215 Our Mutual Friend
-
 </span><span class="ansi-red-fg"> ▼ -229 Babbitt
-
 </span><span class="ansi-red-fg"> ▼ -159 The Red Pony
-
 </span><span class="ansi-red-fg"> ▼ -143 All the King's Men
-
 </span><span class="ansi-green-fg"> ▲ +59 Things Fall Apart
-
 </span><span class="ansi-red-fg"> ▼ -240 Lorna Doone
-
 </span><span class="ansi-red-fg"> ▼ -164 Johnny Tremain
-
 </span><span class="ansi-red-fg"> ▼ -10 Anne of Avonlea
-
 </span><span class="ansi-green-fg"> ▲ +26 Tuck Everlasting
-
 </span><span class="ansi-green-fg"> ▲ +88 The BFG
-
 </span><span class="ansi-red-fg"> ▼ -45 Cannery Row
-
 </span><span class="ansi-green-fg"> ▲ +117 The Joy Luck Club
-
 </span><span class="ansi-green-fg"> ▲ +37 The Silmarillion
-
 </span><span class="ansi-red-fg"> ▼ -30 Roots
-
 </span><span class="ansi-green-fg"> ▲ +38 Little House on the Prairie
-
 </span><span class="ansi-red-fg"> ▼ -80 Native Son
-
 </span><span class="ansi-red-fg"> ▼ -52 Stuart Little
-
 </span><span class="ansi-red-fg"> ▼ -181 Cross Fire
-
 </span><span class="ansi-red-fg"> ▼ -169 The Power and the Glory
-
 </span><span class="ansi-green-fg"> ▲ +130 A Clockwork Orange
-
 </span><span class="ansi-green-fg"> ▲ +19 The Phantom of the Opera
-
 </span><span class="ansi-green-fg"> ▲ +27 The Martian Chronicles
-
 </span><span class="ansi-green-fg"> ▲ +155 The Road
-
 </span><span class="ansi-red-fg"> ▼ -239 The Way of All Flesh
-
 </span><span class="ansi-red-fg"> ▼ -251 Diary of a Wimpy Kid: The Long Haul
-
 </span><span class="ansi-red-fg"> ▼ -108 Villette
-
 </span><span class="ansi-green-fg"> ▲ +191 The Curious Incident of the Dog In the Night-Time
-
 </span><span class="ansi-red-fg"> ▼ -135 The Mysterious Island
-
 </span><span class="ansi-red-fg"> ▼ -50 Song of Solomon
-
 </span><span class="ansi-red-fg"> ▼ -198 Nana
-
 </span><span class="ansi-red-fg"> ▼ -160 Quo Vadis
-
 </span><span class="ansi-red-fg"> ▼ -192 Main Street
-
 </span><span class="ansi-green-fg"> ▲ +170 Matilda
-
 </span><span class="ansi-green-fg"> ▲ +162 Lolita
-
 </span><span class="ansi-green-fg"> ▲ +196 Paper Towns
-
 </span><span class="ansi-red-fg"> ▼ -176 Sounder
-
 </span><span class="ansi-green-fg"> ▲ +34 Are You There God? It's Me, Margaret
-
 </span><span class="ansi-green-fg"> ▲ +212 The Notebook
-
 </span><span class="ansi-green-fg"> ▲ +29 From the Mixed-Up Files of Mrs. Basil E. Frankweiler
-
 </span><span class="ansi-green-fg"> ▲ +96 Atlas Shrugged
-
 </span><span class="ansi-green-fg"> ▲ +81 The Fountainhead
-
 </span><span class="ansi-green-fg"> ▲ +134 Number the Stars
-
 </span><span class="ansi-green-fg"> ▲ +141 The Firm
-
 </span><span class="ansi-red-fg"> ▼ -108 Swann's Way
-
 </span><span class="ansi-green-fg"> ▲ +208 Ender's Game
-
 </span><span class="ansi-green-fg"> ▲ +98 The Name of the Rose
-
 </span><span class="ansi-green-fg"> ▲ +169 A Time to Kill
-
 </span><span class="ansi-green-fg"> ▲ +220 Water for Elephants
-
 </span><span class="ansi-green-fg"> ▲ +131 The Time Machine
-
 </span><span class="ansi-green-fg"> ▲ +226 Eragon
-
 </span><span class="ansi-green-fg"> ▲ +231 The Hitchhiker's Guide to the Galaxy
-
 </span><span class="ansi-red-fg"> ▼ -161 Buddenbrooks
-
 </span><span class="ansi-green-fg"> ▲ +221 A Thousand Splendid Suns
-
 </span><span class="ansi-green-fg"> ▲ +6 The Witch of Blackbird Pond
-
 </span><span class="ansi-green-fg"> ▲ +215 And Then There Were None
-
 </span><span class="ansi-green-fg"> ▲ +49 A Separate Peace
-
 </span><span class="ansi-green-fg"> ▲ +232 Breaking Dawn
-
 </span><span class="ansi-green-fg"> ▲ +20 As I Lay Dying
-
 </span><span class="ansi-green-fg"> ▲ +194 The Girl Who Played With Fire
-
 </span><span class="ansi-green-fg"> ▲ +121 Where the Red Fern Grows
-
 </span><span class="ansi-red-fg"> ▼ -131 Le Morte D'Arthur
-
 </span><span class="ansi-green-fg"> ▲ +267 Mockingjay
-
 </span><span class="ansi-green-fg"> ▲ +181 The Pillars of the Earth
-
 </span><span class="ansi-red-fg"> ▼ -202 Persian Letters
-
 </span><span class="ansi-green-fg"> ▲ +136 The Client
-
 </span><span class="ansi-red-fg"> ▼ -34 Sula
-
 </span><span class="ansi-green-fg"> ▲ +15 Tales of a Fourth Grade Nothing
-
 </span><span class="ansi-red-fg"> ▼ -78 The Merry Adventures of Robin Hood of Great Renown In Nottinghamshire
-
 </span><span class="ansi-red-fg"> ▼ -91 Tortilla Flat
-
 </span><span class="ansi-red-fg"> ▼ -179 Look Homeward, Angel
-
 </span><span class="ansi-red-fg"> ▼ -185 The Mystery of Edwin Drood
-
 </span><span class="ansi-red-fg"> ▼ -6 Brideshead Revisited
-
 </span><span class="ansi-green-fg"> ▲ +138 The Pelican Brief
-
 </span><span class="ansi-green-fg"> ▲ +157 Atonement
-
 </span><span class="ansi-red-fg"> ▼ -157 Washington Square
-
 </span><span class="ansi-green-fg"> ▲ +129 Like Water for Chocolate
-
 </span><span class="ansi-green-fg"> ▲ +246 The Golden Compass
-
 </span><span class="ansi-green-fg"> ▲ +236 The Secret Life of Bees
-
 </span><span class="ansi-green-fg"> ▲ +297 The Fault In Our Stars
-
 </span><span class="ansi-red-fg"> ▼ -164 Nostromo
-
 </span><span class="ansi-red-fg"> ▼ -173 Finnegans Wake
-
 </span><span class="ansi-red-fg"> ▼ -22 The Brethren
-
 </span><span class="ansi-green-fg"> ▲ +189 Coraline
-
 </span><span class="ansi-green-fg"> ▲ +165 Heart of Darkness
-
 </span><span class="ansi-red-fg"> ▼ -8 On the Banks of Plum Creek
-
 </span><span class="ansi-red-fg"> ▼ -115 Rebecca of Sunnybrook Farm
-
 </span><span class="ansi-red-fg"> ▼ -168 The Ambassadors
-
 </span><span class="ansi-red-fg"> ▼ -146 The Secret Agent
-
 </span><span class="ansi-green-fg"> ▲ +66 The House on Mango Street
-
 </span><span class="ansi-red-fg"> ▼ -51 Go Tell It on the Mountain
-
 </span><span class="ansi-green-fg"> ▲ +18 The Testament
-
 </span><span class="ansi-green-fg"> ▲ +102 The Clan of the Cave Bear
-
 </span><span class="ansi-red-fg"> ▼ -87 Cranford
-
 </span><span class="ansi-green-fg"> ▲ +98 Because of Winn-Dixie
-
 </span><span class="ansi-red-fg"> ▼ -33 My Side of the Mountain
-
 </span><span class="ansi-green-fg"> ▲ +125 The Runaway Jury
-
 </span><span class="ansi-red-fg"> ▼ -23 The Mouse and the Motorcycle
-
 </span><span class="ansi-green-fg"> ▲ +193 The Lost Symbol
-
 </span><span class="ansi-red-fg"> ▼ -141 The Forsyte Saga
-
 </span><span class="ansi-green-fg"> ▲ +301 Gone Girl
-
 </span><span class="ansi-green-fg"> ▲ +300 The Lightning Thief
-
 </span><span class="ansi-red-fg"> ▼ -170 The Last Days of Pompeii
-
 </span><span class="ansi-green-fg"> ▲ +92 The Reader
-
 </span><span class="ansi-red-fg"> ▼ -63 Caddie Woodlawn
-
 </span><span class="ansi-green-fg"> ▲ +88 The Tale of Despereaux
-
 </span><span class="ansi-green-fg"> ▲ +220 The Girl Who Kicked the Hornet's Nest
-
 </span><span class="ansi-red-fg"> ▼ -76 Dear Mr. Henshaw
-
 </span><span class="ansi-red-fg"> ▼ -10 The Killer Angels
-
 </span><span class="ansi-green-fg"> ▲ +88 Chronicle of a Death Foretold
-
 </span><span class="ansi-green-fg"> ▲ +222 The Five People You Meet In Heaven
-
 </span><span class="ansi-green-fg"> ▲ +160 The Master and Margarita
-
 </span><span class="ansi-red-fg"> ▼ -90 Winesburg, Ohio
-
 </span><span class="ansi-red-fg"> ▼ -107 P Is for Peril
-
 </span><span class="ansi-green-fg"> ▲ +268 My Sister's Keeper
-
 </span><span class="ansi-red-fg"> ▼ -143 Barnaby Rudge
-
 </span><span class="ansi-green-fg"> ▲ +4 Howards End
-
 </span><span class="ansi-green-fg"> ▲ +14 The Broker
-
 </span><span class="ansi-green-fg"> ▲ +8 The Camel Club
-
 </span><span class="ansi-red-fg"> ▼ -120 The Rainbow
-
 </span><span class="ansi-red-fg"> ▼ -23 The Man In the Iron Mask
-
 </span><span class="ansi-green-fg"> ▲ +62 Mary Poppins
-
 </span><span class="ansi-green-fg"> ▲ +210 Artemis Fowl
-
 </span><span class="ansi-green-fg"> ▲ +216 Dear John
-
 </span><span class="ansi-green-fg"> ▲ +123 Cold Mountain
-
 </span><span class="ansi-green-fg"> ▲ +228 Flowers for Algernon
-
 </span><span class="ansi-red-fg"> ▼ -31 The Dark Is Rising
-
 </span><span class="ansi-red-fg"> ▼ -102 Resurrection
-
 </span><span class="ansi-green-fg"> ▲ +22 Fearless Fourteen
-
 </span><span class="ansi-red-fg"> ▼ -139 A Sentimental Journey Through France and Italy
-
 </span><span class="ansi-green-fg"> ▲ +11 The King of Torts
-
 </span><span class="ansi-green-fg"> ▲ +216 The Graveyard Book
-
 </span><span class="ansi-red-fg"> ▼ -16 The Quiet American
-
 </span><span class="ansi-green-fg"> ▲ +82 The Chamber
-
 </span><span class="ansi-green-fg"> ▲ +74 The English Patient
-
 </span><span class="ansi-green-fg"> ▲ +110 Snow Falling on Cedars
-
 </span><span class="ansi-green-fg"> ▲ +21 The Long Winter
-
 </span><span class="ansi-green-fg"> ▲ +20 Sarah, Plain and Tall
-
 </span><span class="ansi-red-fg"> ▼ -44 Cross Country
-
 </span><span class="ansi-green-fg"> ▲ +56 The Spy Who Came In from the Cold
-
 </span><span class="ansi-green-fg"> ▲ +331 A Game of Thrones
-
 </span><span class="ansi-green-fg"> ▲ +189 The Thorn Birds
-
 </span><span class="ansi-green-fg"> ▲ +45 Old Yeller
-
 </span><span class="ansi-green-fg"> ▲ +7 Ramona Quimby, Age 8
-
 </span><span class="ansi-red-fg"> ▼ -15 Death In Venice
-
 </span><span class="ansi-green-fg"> ▲ +19 By the Shores of Silver Lake
-
 </span><span class="ansi-green-fg"> ▲ +235 Inferno
-
 </span><span class="ansi-green-fg"> ▲ +104 Schindler's List
-
 </span><span class="ansi-green-fg"> ▲ +151 Jonathan Livingston Seagull
-
 </span><span class="ansi-green-fg"> ▲ +266 The Stand
-
 </span><span class="ansi-green-fg"> ▲ +55 The Last Juror
-
 </span><span class="ansi-green-fg"> ▲ +30 Shiloh
-
 </span><span class="ansi-green-fg"> ▲ +267 Girl With a Pearl Earring
-
 </span><span class="ansi-green-fg"> ▲ +167 The Murder of Roger Ackroyd
-
 </span><span class="ansi-green-fg"> ▲ +300 It
-
 </span><span class="ansi-green-fg"> ▲ +136 The Rainmaker
-
 </span><span class="ansi-green-fg"> ▲ +272 The Poisonwood Bible
-
 </span><span class="ansi-green-fg"> ▲ +68 The Indian in the Cupboard
-
 </span><span class="ansi-green-fg"> ▲ +71 The Maltese Falcon
-
 </span><span class="ansi-red-fg"> ▼ -84 The Warden
-
 </span><span class="ansi-green-fg"> ▲ +35 The Summons
-
 </span><span class="ansi-red-fg"> ▼ -26 Encyclopedia Brown: Boy Detective
-
 </span><span class="ansi-green-fg"> ▲ +339 The Time Traveler's Wife
-
 </span><span class="ansi-red-fg"> ▼ -5 The Incredible Journey
-
 </span><span class="ansi-green-fg"> ▲ +103 Daughter of Fortune
-
 </span><span class="ansi-red-fg"> ▼ -38 Shirley
-
 </span><span class="ansi-green-fg"> ▲ +85 Bud, Not Buddy
-
 </span><span class="ansi-green-fg"> ▲ +12 The Horse Whisperer
-
 </span><span class="ansi-green-fg"> ▲ +93 The Street Lawyer
-
 </span><span class="ansi-green-fg"> ▲ +95 Nausea
-
 </span><span class="ansi-red-fg"> ▼ -36 To Have and Have Not
-
 </span><span class="ansi-green-fg"> ▲ +70 The Bridges of Madison County
-
 </span><span class="ansi-green-fg"> ▲ +136 Anne of the Island
-
 </span><span class="ansi-black-fg"> ● 0 The Winter of Our Discontent
-
 </span><span class="ansi-green-fg"> ▲ +339 The Shining
-
 </span><span class="ansi-green-fg"> ▲ +99 The Tenant of Wildfell Hall
-
 </span><span class="ansi-red-fg"> ▼ -3 First Family
-
 </span><span class="ansi-green-fg"> ▲ +111 The Partner
-
 </span><span class="ansi-green-fg"> ▲ +376 The Girl on the Train
-
 </span><span class="ansi-red-fg"> ▼ -62 The Black Arrow: A Tale of the Two Roses
-
 </span><span class="ansi-red-fg"> ▼ -90 The Rise of Silas Lapham
-
 </span><span class="ansi-green-fg"> ▲ +153 The Choice
-
 </span><span class="ansi-red-fg"> ▼ -82 The Virginian: A Horseman of the Plains
-
 </span><span class="ansi-green-fg"> ▲ +307 A Walk to Remember
-
 </span><span class="ansi-green-fg"> ▲ +350 The Maze Runner
-
 </span><span class="ansi-green-fg"> ▲ +176 The Westing Game
-
 </span><span class="ansi-green-fg"> ▲ +11 Misty of Chincoteague
-
 </span><span class="ansi-green-fg"> ▲ +142 Diary of a Wimpy Kid: The Last Straw
-
 </span><span class="ansi-green-fg"> ▲ +19 King Solomon's Mines
-
 </span><span class="ansi-red-fg"> ▼ -56 The Princess of Cleves
-
 </span><span class="ansi-red-fg"> ▼ -14 Jacob Have I Loved
-
 </span><span class="ansi-green-fg"> ▲ +158 Mrs. Frisby and the Rats of NIMH
-
 </span><span class="ansi-green-fg"> ▲ +300 Misery
-
 </span><span class="ansi-green-fg"> ▲ +167 The Cider House Rules
-
 </span><span class="ansi-red-fg"> ▼ -28 King of the Wind
-
 </span><span class="ansi-green-fg"> ▲ +109 The Once and Future King
-
 </span><span class="ansi-green-fg"> ▲ +254 The Witches
-
 </span><span class="ansi-green-fg"> ▲ +264 The Subtle Knife
-
 </span><span class="ansi-green-fg"> ▲ +118 When You Reach Me
-
 </span><span class="ansi-green-fg"> ▲ +310 Carrie
-
 </span><span class="ansi-red-fg"> ▼ -30 The Moon and Sixpence
-
 </span><span class="ansi-red-fg"> ▼ -51 The Higher Power of Lucky
-
 </span><span class="ansi-red-fg"> ▼ -65 Looking Backward, 2000-1887
-
 </span><span class="ansi-red-fg"> ▼ -39 The Wings of the Dove
-
 </span><span class="ansi-red-fg"> ▼ -55 The Summer of the Swans
-
 </span><span class="ansi-green-fg"> ▲ +40 Dangerous Liaisons
-
 </span><span class="ansi-green-fg"> ▲ +346 Jurassic Park
-
 </span><span class="ansi-green-fg"> ▲ +219 The Absolutely True Diary of a Part-time Indian
-
 </span><span class="ansi-green-fg"> ▲ +19 The Grey King
-
 </span><span class="ansi-green-fg"> ▲ +13 The Leopard
-
 </span><span class="ansi-green-fg"> ▲ +75 The Mammoth Hunters
-
 </span><span class="ansi-green-fg"> ▲ +84 The Trumpet of the Swan
-
 </span><span class="ansi-green-fg"> ▲ +263 The Lucky One
-
 </span><span class="ansi-green-fg"> ▲ +82 These Happy Golden Years
-
 </span><span class="ansi-red-fg"> ▼ -51 Arrowsmith
-
 </span><span class="ansi-green-fg"> ▲ +62 Julie of the Wolves
-
 </span><span class="ansi-green-fg"> ▲ +286 The Screwtape Letters
-
 </span><span class="ansi-green-fg"> ▲ +127 The Fall
-
 </span><span class="ansi-green-fg"> ▲ +226 The No. 1 Ladies' Detective Agency
-
 </span><span class="ansi-green-fg"> ▲ +5 Worst Case
-
 </span><span class="ansi-red-fg"> ▼ -15 Lost Horizon
-
 </span><span class="ansi-green-fg"> ▲ +317 The Gunslinger
-
 </span><span class="ansi-red-fg"> ▼ -38 The Slave Dancer
-
 </span><span class="ansi-green-fg"> ▲ +429 Harry Potter and the Half-Blood Prince
-
 </span><span class="ansi-green-fg"> ▲ +287 Inkheart
-
 </span><span class="ansi-green-fg"> ▲ +16 Ramona and her Father
-
 </span><span class="ansi-green-fg"> ▲ +159 Inkspell
-
 </span><span class="ansi-green-fg"> ▲ +85 Ramona the Pest
-
 </span><span class="ansi-green-fg"> ▲ +189 Walk Two Moons
-
 </span><span class="ansi-green-fg"> ▲ +384 Miss Peregrine's Home for Peculiar Children
-
 </span><span class="ansi-green-fg"> ▲ +54 The Chocolate War
-
 </span><span class="ansi-green-fg"> ▲ +120 Sophie's Choice
-
 </span><span class="ansi-green-fg"> ▲ +403 Looking for Alaska
-
 </span><span class="ansi-green-fg"> ▲ +240 Breakfast at Tiffany's
-
 </span><span class="ansi-green-fg"> ▲ +62 The Razor's Edge
-
 </span><span class="ansi-green-fg"> ▲ +201 Dreamcatcher
-
 </span><span class="ansi-green-fg"> ▲ +127 Orlando
-
 </span><span class="ansi-green-fg"> ▲ +270 The Things they Carried
-
 </span><span class="ansi-green-fg"> ▲ +125 Little Town on the Prairie
-
 </span><span class="ansi-green-fg"> ▲ +202 Nights in Rodanthe
-
 </span><span class="ansi-green-fg"> ▲ +290 The Amber Spyglass
-
 </span><span class="ansi-green-fg"> ▲ +157 The Miraculous Journey of Edward Tulane
-
 </span><span class="ansi-green-fg"> ▲ +103 Flatland
-
 </span><span class="ansi-green-fg"> ▲ +350 Diary of a Wimpy Kid
-
 </span><span class="ansi-green-fg"> ▲ +338 The Memory Keeper's Daughter
-
 </span><span class="ansi-green-fg"> ▲ +203 The Wedding
-
 </span><span class="ansi-green-fg"> ▲ +278 Fried Green Tomatoes at the Whistle-Stop Cafe
-
 </span><span class="ansi-green-fg"> ▲ +103 The Cricket in Times Square
-
 </span><span class="ansi-green-fg"> ▲ +270 The Phantom Tollbooth
-
 </span><span class="ansi-red-fg"> ▼ -13 Rob Roy
-
 </span><span class="ansi-green-fg"> ▲ +209 The Death of Ivan Ilych
-
 </span><span class="ansi-green-fg"> ▲ +34 Alex Cross's Trial
-
 </span><span class="ansi-red-fg"> ▼ -22 Kenilworth
-
 </span><span class="ansi-green-fg"> ▲ +16 The Life and Opinions of Tristram Shandy
-
 </span><span class="ansi-green-fg"> ▲ +282 The Remains of the Day
-
 </span><span class="ansi-red-fg"> ▼ -14 M.C. Higgins, The Great
-
 </span><span class="ansi-green-fg"> ▲ +5 Call It Courage
-
 </span><span class="ansi-green-fg"> ▲ +272 Go Set a Watchman
-
 </span><span class="ansi-green-fg"> ▲ +77 Bleachers
-
 </span><span class="ansi-green-fg"> ▲ +9 Elijah of Buxton
-
 </span><span class="ansi-green-fg"> ▲ +37 Swimsuit
-
 </span><span class="ansi-green-fg"> ▲ +321 Cat's Cradle
-
 </span><span class="ansi-green-fg"> ▲ +35 The Caine Mutiny
-
 </span><span class="ansi-green-fg"> ▲ +45 The Heart of the Matter
-
 </span><span class="ansi-green-fg"> ▲ +170 Harriet, the Spy
-
 </span><span class="ansi-green-fg"> ▲ +55 Darkness at Noon
-
 </span><span class="ansi-green-fg"> ▲ +302 A Prayer for Owen Meany
-
 </span><span class="ansi-green-fg"> ▲ +294 The God of Small Things
-
 </span><span class="ansi-green-fg"> ▲ +130 The Associate
-
 </span><span class="ansi-green-fg"> ▲ +369 The Shack
-
 </span><span class="ansi-green-fg"> ▲ +45 The Naked and the Dead
-
 </span><span class="ansi-green-fg"> ▲ +419 The Sea of Monsters
-
 </span><span class="ansi-green-fg"> ▲ +306 Stranger in a Strange Land
-
 </span><span class="ansi-green-fg"> ▲ +220 Vision in White
-
 </span><span class="ansi-green-fg"> ▲ +53 The Whipping Boy
-
 </span><span class="ansi-green-fg"> ▲ +398 Room
-
 </span><span class="ansi-green-fg"> ▲ +378 Deception Point
 </span></pre>
 </div>
 </div>
 </div>
 <p>Let’s see which novels had the most movement up or down!</p>
-<div id="a05d2a06" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="9">
+<div id="a474c161" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="9">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="bu">sorted</span> <span class="op">=</span> df.sort_values(by<span class="op">=</span>[<span class="st">'points_moved'</span>])</span>
@@ -1706,15 +1209,15 @@ Name: count, dtype: int64</code></pre>
 Little House In the Big Woods     Laura Ingalls Wilder             1           214                  213
           Pride and Prejudice              Jane Austen             2             6                    8
                  First Family           David Baldacci             3           400                  403
-                  Howards End             E.M. Forster             4           340                  336
             The Little Prince Antoine de Saint-Exupéry             4            35                   39
-                      Rebecca        Daphne Du Maurier             5           130                  125
-                   Worst Case          James Patterson             5           443                  438
+                  Howards End             E.M. Forster             4           340                  336
+              Call It Courage         Armstrong Sperry             5           480                  475
        The Incredible Journey          Sheila Burnford             5           387                  392
-              Call It Courage         Armstrong Sperry             5           480                  475</code></pre>
+                      Rebecca        Daphne Du Maurier             5           130                  125
+                   Worst Case          James Patterson             5           443                  438</code></pre>
 </div>
 </div>
-<div id="4f0a41c4" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="10">
+<div id="d818c6b6" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="10">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="bu">sorted</span> <span class="op">=</span> df.sort_values(by<span class="op">=</span>[<span class="st">'points_moved'</span>], ascending<span class="op">=</span><span class="va">False</span>)</span>
@@ -1736,7 +1239,7 @@ Miss Peregrine's Home for Peculiar Children     Ransom Riggs           384      
 </div>
 <p>Above we see that Steinbeck’s “The Winter of Our Discontent”, stayed at the same ranking of 397. Pride and Prejudice remained quite high as well.</p>
 <p>20k Leagues under the sea dropped the most, from rank 37 in the top 500 list, to rank 481 in the goodreads list! Harry Potter and The Sea of Monsters rose up the most.</p>
-<div id="90071a6e" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="11">
+<div id="2a09e29f" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="11">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'points_moved'</span>].mean()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1747,7 +1250,7 @@ Miss Peregrine's Home for Peculiar Children     Ransom Riggs           384      
 </div>
 <hr>
 <p>Let’s take a look at some of these metrics for rankings based on number of editions and total holdings.</p>
-<div id="c400fc7d" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:1000}}" data-execution_count="12">
+<div id="ad7d6017" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;,&quot;height&quot;:1000}}" data-execution_count="12">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
@@ -1793,7 +1296,7 @@ PearsonRResult(statistic=np.float64(0.6985608812420623), pvalue=np.float64(1.116
 </div>
 </div>
 </div>
-<div id="b1763c2b" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="13">
+<div id="994139a7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="13">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> df.<span class="bu">apply</span>(<span class="kw">lambda</span> d: print_rankings(d, <span class="st">"oclc_editions_rank"</span>), axis<span class="op">=</span><span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -1801,999 +1304,505 @@ PearsonRResult(statistic=np.float64(0.6985608812420623), pvalue=np.float64(1.116
 <div class="cell-output cell-output-stdout">
 <div class="ansi-escaped-output">
 <pre><span class="ansi-black-fg"> ● 0 Don Quixote
-
 </span><span class="ansi-red-fg"> ▼ -31 Alice's Adventures in Wonderland
-
 </span><span class="ansi-red-fg"> ▼ -3 The Adventures of Huckleberry Finn
-
 </span><span class="ansi-red-fg"> ▼ -3 The Adventures of Tom Sawyer
-
 </span><span class="ansi-green-fg"> ▲ +3 Treasure Island
-
 </span><span class="ansi-green-fg"> ▲ +3 Pride and Prejudice
-
 </span><span class="ansi-red-fg"> ▼ -4 Wuthering Heights
-
 </span><span class="ansi-green-fg"> ▲ +3 Jane Eyre
-
 </span><span class="ansi-red-fg"> ▼ -10 Moby Dick
-
 </span><span class="ansi-red-fg"> ▼ -17 The Scarlet Letter
-
 </span><span class="ansi-red-fg"> ▼ -24 Gulliver's Travels
-
 </span><span class="ansi-red-fg"> ▼ -9 The Pilgrim's Progress
-
 </span><span class="ansi-green-fg"> ▲ +5 A Christmas Carol
-
 </span><span class="ansi-red-fg"> ▼ -2 David Copperfield
-
 </span><span class="ansi-red-fg"> ▼ -2 A Tale of Two Cities
-
 </span><span class="ansi-red-fg"> ▼ -9 Little Women
-
 </span><span class="ansi-red-fg"> ▼ -1 Great Expectations
-
 </span><span class="ansi-red-fg"> ▼ -178 The Hobbit, or, There and Back Again
-
 </span><span class="ansi-red-fg"> ▼ -12 Frankenstein, or, the Modern Prometheus
-
 </span><span class="ansi-green-fg"> ▲ +11 Oliver Twist
-
 </span><span class="ansi-green-fg"> ▲ +1 Uncle Tom's Cabin
-
 </span><span class="ansi-red-fg"> ▼ -135 Crime and Punishment
-
 </span><span class="ansi-red-fg"> ▼ -95 Madame Bovary: Patterns of Provincial life
-
 </span><span class="ansi-red-fg"> ▼ -390 The Return of the King
-
 </span><span class="ansi-red-fg"> ▼ -13 Dracula
-
 </span><span class="ansi-green-fg"> ▲ +16 The Three Musketeers
-
 </span><span class="ansi-red-fg"> ▼ -74 Brave New World
-
 </span><span class="ansi-red-fg"> ▼ -186 War and Peace
-
 </span><span class="ansi-red-fg"> ▼ -110 To Kill a Mockingbird
-
 </span><span class="ansi-red-fg"> ▼ -101 The Wizard of Oz
-
 </span><span class="ansi-green-fg"> ▲ +7 Les Misérables
-
 </span><span class="ansi-red-fg"> ▼ -36 The Secret Garden
-
 </span><span class="ansi-red-fg"> ▼ -7 Animal Farm
-
 </span><span class="ansi-red-fg"> ▼ -12 The Great Gatsby
-
 </span><span class="ansi-green-fg"> ▲ +13 The Little Prince
-
 </span><span class="ansi-red-fg"> ▼ -13 The Call of the Wild
-
 </span><span class="ansi-green-fg"> ▲ +8 20,000 Leagues Under the Sea
-
 </span><span class="ansi-green-fg"> ▲ +10 Anna Karenina
-
 </span><span class="ansi-red-fg"> ▼ -27 The Wind in the Willows
-
 </span><span class="ansi-green-fg"> ▲ +8 The Picture of Dorian Gray
-
 </span><span class="ansi-red-fg"> ▼ -50 The Grapes of Wrath
-
 </span><span class="ansi-red-fg"> ▼ -14 Sense and Sensibility
-
 </span><span class="ansi-red-fg"> ▼ -2 The Last of the Mohicans
-
 </span><span class="ansi-red-fg"> ▼ -9 Tess of the d'Urbervilles
-
 </span><span class="ansi-red-fg"> ▼ -109 Harry Potter and the Sorcerer's Stone
-
 </span><span class="ansi-green-fg"> ▲ +5 Heidi
-
 </span><span class="ansi-red-fg"> ▼ -10 Ulysses
-
 </span><span class="ansi-red-fg"> ▼ -332 The Complete Sherlock Holmes
-
 </span><span class="ansi-green-fg"> ▲ +5 The Count of Monte Cristo
-
 </span><span class="ansi-green-fg"> ▲ +3 The Old Man and the Sea
-
 </span><span class="ansi-red-fg"> ▼ -124 The Lion, the Witch, and the Wardrobe
-
 </span><span class="ansi-green-fg"> ▲ +26 The Hunchback of Notre Dame
-
 </span><span class="ansi-red-fg"> ▼ -227 Pinocchio
-
 </span><span class="ansi-red-fg"> ▼ -295 One Hundred Years of Solitude
-
 </span><span class="ansi-green-fg"> ▲ +43 Ivanhoe
-
 </span><span class="ansi-red-fg"> ▼ -81 The Red Badge of Courage
-
 </span><span class="ansi-red-fg"> ▼ -39 Anne of Green Gables
-
 </span><span class="ansi-red-fg"> ▼ -28 Black Beauty
-
 </span><span class="ansi-red-fg"> ▼ -132 Peter Pan
-
 </span><span class="ansi-red-fg"> ▼ -43 A Farewell to Arms
-
 </span><span class="ansi-red-fg"> ▼ -46 The House of the Seven Gables
-
 </span><span class="ansi-red-fg"> ▼ -57 Lord of the Flies
-
 </span><span class="ansi-red-fg"> ▼ -11 The Prince and the Pauper
-
 </span><span class="ansi-red-fg"> ▼ -26 A Portrait of the Artist as a Young Man
-
 </span><span class="ansi-black-fg"> ● 0 Lord Jim
-
 </span><span class="ansi-red-fg"> ▼ -106 Harry Potter and the Chamber of Secrets
-
 </span><span class="ansi-green-fg"> ▲ +7 The Stranger
-
 </span><span class="ansi-green-fg"> ▲ +33 The Trial
-
 </span><span class="ansi-red-fg"> ▼ -43 Lady Chatterley's Lover
-
 </span><span class="ansi-red-fg"> ▼ -423 Kidnapped: The Adventures of David Balfour
-
 </span><span class="ansi-red-fg"> ▼ -76 The Catcher in the Rye
-
 </span><span class="ansi-red-fg"> ▼ -63 Fahrenheit 451
-
 </span><span class="ansi-green-fg"> ▲ +20 A Journey to the Center of the Earth
-
 </span><span class="ansi-green-fg"> ▲ +16 Vanity Fair
-
 </span><span class="ansi-green-fg"> ▲ +5 All Quiet on the Western Front
-
 </span><span class="ansi-red-fg"> ▼ -87 Gone with the Wind
-
 </span><span class="ansi-red-fg"> ▼ -103 My Ántonia
-
 </span><span class="ansi-red-fg"> ▼ -13 Of Mice and Men
-
 </span><span class="ansi-green-fg"> ▲ +66 The Vicar of Wakefield
-
 </span><span class="ansi-green-fg"> ▲ +6 A Connecticut Yankee in King Arthur's Court
-
 </span><span class="ansi-green-fg"> ▲ +32 White Fang
-
 </span><span class="ansi-red-fg"> ▼ -43 Fathers and Sons
-
 </span><span class="ansi-red-fg"> ▼ -220 Doctor Zhivago
-
 </span><span class="ansi-green-fg"> ▲ +62 The Decameron
-
 </span><span class="ansi-red-fg"> ▼ -42 Nineteen Eighty-Four
-
 </span><span class="ansi-red-fg"> ▼ -79 The Jungle
-
 </span><span class="ansi-red-fg"> ▼ -111 The Da Vinci Code
-
 </span><span class="ansi-green-fg"> ▲ +85 Persuasion
-
 </span><span class="ansi-green-fg"> ▲ +27 Mansfield Park
-
 </span><span class="ansi-green-fg"> ▲ +43 Candide
-
 </span><span class="ansi-red-fg"> ▼ -16 For Whom the Bell Tolls
-
 </span><span class="ansi-red-fg"> ▼ -12 Far from the Madding Crowd
-
 </span><span class="ansi-red-fg"> ▼ -195 The Fellowship of the Ring
-
 </span><span class="ansi-red-fg"> ▼ -32 The Return of the Native
-
 </span><span class="ansi-red-fg"> ▼ -18 Sons and Lovers
-
 </span><span class="ansi-red-fg"> ▼ -141 Charlotte's Web
-
 </span><span class="ansi-green-fg"> ▲ +9 The Swiss Family Robinson
-
 </span><span class="ansi-green-fg"> ▲ +27 Bleak House
-
 </span><span class="ansi-green-fg"> ▲ +58 Père Goriot
-
 </span><span class="ansi-green-fg"> ▲ +32 Utopia
-
 </span><span class="ansi-green-fg"> ▲ +35 The History of Tom Jones, a Foundling
-
 </span><span class="ansi-red-fg"> ▼ -76 Harry Potter and the Prisoner of Azkaban
-
 </span><span class="ansi-green-fg"> ▲ +22 Kim
-
 </span><span class="ansi-red-fg"> ▼ -79 The Sound and the Fury
-
 </span><span class="ansi-red-fg"> ▼ -102 Harry Potter and the Goblet of Fire
-
 </span><span class="ansi-green-fg"> ▲ +34 The Mill on the Floss
-
 </span><span class="ansi-red-fg"> ▼ -161 A Wrinkle in Time
-
 </span><span class="ansi-green-fg"> ▲ +49 The Hound of the Baskervilles
-
 </span><span class="ansi-red-fg"> ▼ -228 The Two Towers
-
 </span><span class="ansi-green-fg"> ▲ +9 The War of the Worlds
-
 </span><span class="ansi-green-fg"> ▲ +15 Middlemarch
-
 </span><span class="ansi-red-fg"> ▼ -38 The Age of Innocence
-
 </span><span class="ansi-red-fg"> ▼ -122 The Color Purple
-
 </span><span class="ansi-green-fg"> ▲ +21 Northanger Abbey
-
 </span><span class="ansi-red-fg"> ▼ -90 East of Eden
-
 </span><span class="ansi-red-fg"> ▼ -77 On the Road
-
 </span><span class="ansi-red-fg"> ▼ -65 Catch-22
-
 </span><span class="ansi-green-fg"> ▲ +89 Around the World in Eighty Days
-
 </span><span class="ansi-green-fg"> ▲ +43 Hard Times
-
 </span><span class="ansi-red-fg"> ▼ -105 Beloved
-
 </span><span class="ansi-black-fg"> ● 0 Mrs. Dalloway
-
 </span><span class="ansi-red-fg"> ▼ -6 To the Lighthouse
-
 </span><span class="ansi-red-fg"> ▼ -110 The Magician's Nephew
-
 </span><span class="ansi-red-fg"> ▼ -94 Harry Potter and the Order of the Phoenix
-
 </span><span class="ansi-green-fg"> ▲ +22 The Sun Also Rises
-
 </span><span class="ansi-red-fg"> ▼ -80 The Good Earth
-
 </span><span class="ansi-green-fg"> ▲ +70 Silas Marner
-
 </span><span class="ansi-red-fg"> ▼ -81 Love in the Time of Cholera
-
 </span><span class="ansi-red-fg"> ▼ -8 Rebecca
-
 </span><span class="ansi-red-fg"> ▼ -12 Jude the Obscure
-
 </span><span class="ansi-red-fg"> ▼ -131 Twilight
-
 </span><span class="ansi-red-fg"> ▼ -25 A Passage to India
-
 </span><span class="ansi-green-fg"> ▲ +49 The Plague
-
 </span><span class="ansi-red-fg"> ▼ -36 Nicholas Nickleby
-
 </span><span class="ansi-green-fg"> ▲ +43 The Pearl
-
 </span><span class="ansi-red-fg"> ▼ -41 Ethan Frome
-
 </span><span class="ansi-green-fg"> ▲ +28 The Tale of Genji
-
 </span><span class="ansi-red-fg"> ▼ -142 The Giver
-
 </span><span class="ansi-red-fg"> ▼ -15 The Alchemist
-
 </span><span class="ansi-green-fg"> ▲ +60 The Strange Case of Dr. Jekyll and Mr. Hyde
-
 </span><span class="ansi-green-fg"> ▲ +33 Robinson Crusoe
-
 </span><span class="ansi-red-fg"> ▼ -34 Tender is the Night
-
 </span><span class="ansi-green-fg"> ▲ +23 The Idiot
-
 </span><span class="ansi-red-fg"> ▼ -201 Hatchet
-
 </span><span class="ansi-red-fg"> ▼ -111 The Kite Runner
-
 </span><span class="ansi-red-fg"> ▼ -77 One Flew Over the Cuckoo's Nest
-
 </span><span class="ansi-green-fg"> ▲ +15 The Portrait of a Lady
-
 </span><span class="ansi-red-fg"> ▼ -91 The Outsiders
-
 </span><span class="ansi-green-fg"> ▲ +80 Ben-Hur
-
 </span><span class="ansi-green-fg"> ▲ +9 The Mayor of Casterbridge
-
 </span><span class="ansi-red-fg"> ▼ -57 Cry, The Beloved Country
-
 </span><span class="ansi-red-fg"> ▼ -160 The Last Battle
-
 </span><span class="ansi-green-fg"> ▲ +9 Captains Courageous
-
 </span><span class="ansi-green-fg"> ▲ +75 The Castle
-
 </span><span class="ansi-green-fg"> ▲ +119 The Metamorphosis
-
 </span><span class="ansi-green-fg"> ▲ +93 The Magic Mountain (Der Zauberberg)
-
 </span><span class="ansi-red-fg"> ▼ -115 James and the Giant Peach
-
 </span><span class="ansi-red-fg"> ▼ -105 The Horse and His Boy
-
 </span><span class="ansi-red-fg"> ▼ -111 The Voyage of the Dawn Treader
-
 </span><span class="ansi-red-fg"> ▼ -60 The Bell Jar
-
 </span><span class="ansi-red-fg"> ▼ -4 Women in Love
-
 </span><span class="ansi-red-fg"> ▼ -103 The Yearling
-
 </span><span class="ansi-red-fg"> ▼ -79 O Pioneers!
-
 </span><span class="ansi-red-fg"> ▼ -50 The Handmaid's Tale
-
 </span><span class="ansi-green-fg"> ▲ +51 The Moonstone
-
 </span><span class="ansi-green-fg"> ▲ +69 The Old Curiosity Shop
-
 </span><span class="ansi-green-fg"> ▲ +71 Little Dorrit
-
 </span><span class="ansi-red-fg"> ▼ -197 Prince Caspian: The Return to Narnia
-
 </span><span class="ansi-red-fg"> ▼ -3 Sister Carrie
-
 </span><span class="ansi-red-fg"> ▼ -75 The Silver Chair
-
 </span><span class="ansi-red-fg"> ▼ -220 The Hunger Games
-
 </span><span class="ansi-red-fg"> ▼ -41 This Side of Paradise
-
 </span><span class="ansi-green-fg"> ▲ +132 Eugénie Grandet
-
 </span><span class="ansi-red-fg"> ▼ -13 Of Human Bondage
-
 </span><span class="ansi-green-fg"> ▲ +60 Dream of the Red Chamber
-
 </span><span class="ansi-red-fg"> ▼ -53 Life of Pi
-
 </span><span class="ansi-red-fg"> ▼ -98 Harry Potter and the Deathly Hallows
-
 </span><span class="ansi-red-fg"> ▼ -79 Invisible Man
-
 </span><span class="ansi-green-fg"> ▲ +97 Steppenwolf
-
 </span><span class="ansi-green-fg"> ▲ +167 The Sorrows of Young Werther
-
 </span><span class="ansi-red-fg"> ▼ -139 Bridge to Terabithia
-
 </span><span class="ansi-green-fg"> ▲ +73 The Invisible Man
-
 </span><span class="ansi-red-fg"> ▼ -138 Holes
-
 </span><span class="ansi-green-fg"> ▲ +110 Siddhartha
-
 </span><span class="ansi-red-fg"> ▼ -97 A Tree Grows in Brooklyn
-
 </span><span class="ansi-green-fg"> ▲ +154 Through the Looking-Glass, and What Alice Found There
-
 </span><span class="ansi-red-fg"> ▼ -111 In Cold Blood
-
 </span><span class="ansi-red-fg"> ▼ -2 The House of the Spirits
-
 </span><span class="ansi-green-fg"> ▲ +85 Adam Bede
-
 </span><span class="ansi-green-fg"> ▲ +153 The Betrothed
-
 </span><span class="ansi-red-fg"> ▼ -94 The Book Thief
-
 </span><span class="ansi-red-fg"> ▼ -114 Their Eyes Were Watching God
-
 </span><span class="ansi-red-fg"> ▼ -130 One Day in the Life of Ivan Denisovich
-
 </span><span class="ansi-green-fg"> ▲ +145 The Sea Wolf
-
 </span><span class="ansi-red-fg"> ▼ -197 Catching Fire
-
 </span><span class="ansi-red-fg"> ▼ -179 Roll of Thunder, Hear My Cry
-
 </span><span class="ansi-red-fg"> ▼ -67 Death Comes for the Archbishop
-
 </span><span class="ansi-red-fg"> ▼ -2 The House of Mirth
-
 </span><span class="ansi-red-fg"> ▼ -47 Light in August
-
 </span><span class="ansi-green-fg"> ▲ +70 The Pickwick Papers
-
 </span><span class="ansi-green-fg"> ▲ +59 Remembrance of Things Past
-
 </span><span class="ansi-red-fg"> ▼ -291 Barchester Towers and the Warden
-
 </span><span class="ansi-green-fg"> ▲ +8 The Bridge of San Luis Rey
-
 </span><span class="ansi-red-fg"> ▼ -108 The Help
-
 </span><span class="ansi-green-fg"> ▲ +42 Murder on the Orient Express
-
 </span><span class="ansi-red-fg"> ▼ -135 The Lovely Bones
-
 </span><span class="ansi-red-fg"> ▼ -176 The Appeal
-
 </span><span class="ansi-green-fg"> ▲ +115 Dombey And Son
-
 </span><span class="ansi-red-fg"> ▼ -173 Slaughterhouse-Five
-
 </span><span class="ansi-green-fg"> ▲ +9 An American Tragedy
-
 </span><span class="ansi-red-fg"> ▼ -57 The Bluest Eye
-
 </span><span class="ansi-red-fg"> ▼ -101 Little House In the Big Woods
-
 </span><span class="ansi-green-fg"> ▲ +29 Pippi Longstocking
-
 </span><span class="ansi-green-fg"> ▲ +133 Germinal
-
 </span><span class="ansi-red-fg"> ▼ -12 The Heart Is a Lonely Hunter
-
 </span><span class="ansi-green-fg"> ▲ +77 The Woman In White
-
 </span><span class="ansi-red-fg"> ▼ -67 Absalom, Absalom!
-
 </span><span class="ansi-red-fg"> ▼ -144 A Painted House
-
 </span><span class="ansi-red-fg"> ▼ -53 The Girl With the Dragon Tattoo
-
 </span><span class="ansi-green-fg"> ▲ +40 A Room With a View
-
 </span><span class="ansi-red-fg"> ▼ -73 Watership Down
-
 </span><span class="ansi-red-fg"> ▼ -29 Memoirs of a Geisha
-
 </span><span class="ansi-green-fg"> ▲ +101 Our Mutual Friend
-
 </span><span class="ansi-green-fg"> ▲ +56 Babbitt
-
 </span><span class="ansi-green-fg"> ▲ +77 The Red Pony
-
 </span><span class="ansi-red-fg"> ▼ -43 All the King's Men
-
 </span><span class="ansi-red-fg"> ▼ -1 Things Fall Apart
-
 </span><span class="ansi-green-fg"> ▲ +110 Lorna Doone
-
 </span><span class="ansi-red-fg"> ▼ -121 Johnny Tremain
-
 </span><span class="ansi-green-fg"> ▲ +12 Anne of Avonlea
-
 </span><span class="ansi-red-fg"> ▼ -138 Tuck Everlasting
-
 </span><span class="ansi-red-fg"> ▼ -120 The BFG
-
 </span><span class="ansi-red-fg"> ▼ -20 Cannery Row
-
 </span><span class="ansi-red-fg"> ▼ -97 The Joy Luck Club
-
 </span><span class="ansi-green-fg"> ▲ +39 The Silmarillion
-
 </span><span class="ansi-red-fg"> ▼ -127 Roots
-
 </span><span class="ansi-red-fg"> ▼ -77 Little House on the Prairie
-
 </span><span class="ansi-red-fg"> ▼ -42 Native Son
-
 </span><span class="ansi-red-fg"> ▼ -103 Stuart Little
-
 </span><span class="ansi-red-fg"> ▼ -242 Cross Fire
-
 </span><span class="ansi-green-fg"> ▲ +87 The Power and the Glory
-
 </span><span class="ansi-green-fg"> ▲ +39 A Clockwork Orange
-
 </span><span class="ansi-green-fg"> ▲ +76 The Phantom of the Opera
-
 </span><span class="ansi-green-fg"> ▲ +11 The Martian Chronicles
-
 </span><span class="ansi-red-fg"> ▼ -104 The Road
-
 </span><span class="ansi-green-fg"> ▲ +75 The Way of All Flesh
-
 </span><span class="ansi-red-fg"> ▼ -176 Diary of a Wimpy Kid: The Long Haul
-
 </span><span class="ansi-green-fg"> ▲ +110 Villette
-
 </span><span class="ansi-red-fg"> ▼ -37 The Curious Incident of the Dog In the Night-Time
-
 </span><span class="ansi-green-fg"> ▲ +197 The Mysterious Island
-
 </span><span class="ansi-red-fg"> ▼ -50 Song of Solomon
-
 </span><span class="ansi-green-fg"> ▲ +175 Nana
-
 </span><span class="ansi-green-fg"> ▲ +203 Quo Vadis
-
 </span><span class="ansi-green-fg"> ▲ +33 Main Street
-
 </span><span class="ansi-green-fg"> ▲ +53 Matilda
-
 </span><span class="ansi-red-fg"> ▼ -215 Lolita
-
 </span><span class="ansi-red-fg"> ▼ -133 Paper Towns
-
 </span><span class="ansi-red-fg"> ▼ -193 Sounder
-
 </span><span class="ansi-red-fg"> ▼ -130 Are You There God? It's Me, Margaret
-
 </span><span class="ansi-red-fg"> ▼ -37 The Notebook
-
 </span><span class="ansi-red-fg"> ▼ -127 From the Mixed-Up Files of Mrs. Basil E. Frankweiler
-
 </span><span class="ansi-red-fg"> ▼ -93 Atlas Shrugged
-
 </span><span class="ansi-red-fg"> ▼ -53 The Fountainhead
-
 </span><span class="ansi-red-fg"> ▼ -110 Number the Stars
-
 </span><span class="ansi-red-fg"> ▼ -1 The Firm
-
 </span><span class="ansi-green-fg"> ▲ +92 Swann's Way
-
 </span><span class="ansi-red-fg"> ▼ -92 Ender's Game
-
 </span><span class="ansi-green-fg"> ▲ +102 The Name of the Rose
-
 </span><span class="ansi-red-fg"> ▼ -58 A Time to Kill
-
 </span><span class="ansi-red-fg"> ▼ -102 Water for Elephants
-
 </span><span class="ansi-green-fg"> ▲ +161 The Time Machine
-
 </span><span class="ansi-red-fg"> ▼ -130 Eragon
-
 </span><span class="ansi-red-fg"> ▼ -30 The Hitchhiker's Guide to the Galaxy
-
 </span><span class="ansi-green-fg"> ▲ +115 Buddenbrooks
-
 </span><span class="ansi-red-fg"> ▼ -29 A Thousand Splendid Suns
-
 </span><span class="ansi-red-fg"> ▼ -125 The Witch of Blackbird Pond
-
 </span><span class="ansi-red-fg"> ▼ -38 And Then There Were None
-
 </span><span class="ansi-red-fg"> ▼ -89 A Separate Peace
-
 </span><span class="ansi-red-fg"> ▼ -98 Breaking Dawn
-
 </span><span class="ansi-green-fg"> ▲ +40 As I Lay Dying
-
 </span><span class="ansi-red-fg"> ▼ -52 The Girl Who Played With Fire
-
 </span><span class="ansi-red-fg"> ▼ -178 Where the Red Fern Grows
-
 </span><span class="ansi-green-fg"> ▲ +57 Le Morte D'Arthur
-
 </span><span class="ansi-red-fg"> ▼ -112 Mockingjay
-
 </span><span class="ansi-green-fg"> ▲ +37 The Pillars of the Earth
-
 </span><span class="ansi-green-fg"> ▲ +154 Persian Letters
-
 </span><span class="ansi-red-fg"> ▼ -22 The Client
-
 </span><span class="ansi-red-fg"> ▼ -4 Sula
-
 </span><span class="ansi-red-fg"> ▼ -136 Tales of a Fourth Grade Nothing
-
 </span><span class="ansi-green-fg"> ▲ +13 The Merry Adventures of Robin Hood of Great Renown In Nottinghamshire
-
 </span><span class="ansi-green-fg"> ▲ +37 Tortilla Flat
-
 </span><span class="ansi-green-fg"> ▲ +2 Look Homeward, Angel
-
 </span><span class="ansi-green-fg"> ▲ +180 The Mystery of Edwin Drood
-
 </span><span class="ansi-red-fg"> ▼ -5 Brideshead Revisited
-
 </span><span class="ansi-red-fg"> ▼ -1 The Pelican Brief
-
 </span><span class="ansi-red-fg"> ▼ -21 Atonement
-
 </span><span class="ansi-green-fg"> ▲ +119 Washington Square
-
 </span><span class="ansi-red-fg"> ▼ -191 Like Water for Chocolate
-
 </span><span class="ansi-red-fg"> ▼ -171 The Golden Compass
-
 </span><span class="ansi-red-fg"> ▼ -106 The Secret Life of Bees
-
 </span><span class="ansi-red-fg"> ▼ -28 The Fault In Our Stars
-
 </span><span class="ansi-green-fg"> ▲ +145 Nostromo
-
 </span><span class="ansi-green-fg"> ▲ +78 Finnegans Wake
-
 </span><span class="ansi-green-fg"> ▲ +4 The Brethren
-
 </span><span class="ansi-green-fg"> ▲ +12 Coraline
-
 </span><span class="ansi-green-fg"> ▲ +208 Heart of Darkness
-
 </span><span class="ansi-red-fg"> ▼ -104 On the Banks of Plum Creek
-
 </span><span class="ansi-red-fg"> ▼ -32 Rebecca of Sunnybrook Farm
-
 </span><span class="ansi-green-fg"> ▲ +111 The Ambassadors
-
 </span><span class="ansi-green-fg"> ▲ +177 The Secret Agent
-
 </span><span class="ansi-red-fg"> ▼ -94 The House on Mango Street
-
 </span><span class="ansi-green-fg"> ▲ +38 Go Tell It on the Mountain
-
 </span><span class="ansi-green-fg"> ▲ +25 The Testament
-
 </span><span class="ansi-red-fg"> ▼ -80 The Clan of the Cave Bear
-
 </span><span class="ansi-green-fg"> ▲ +187 Cranford
-
 </span><span class="ansi-red-fg"> ▼ -100 Because of Winn-Dixie
-
 </span><span class="ansi-red-fg"> ▼ -127 My Side of the Mountain
-
 </span><span class="ansi-red-fg"> ▼ -48 The Runaway Jury
-
 </span><span class="ansi-red-fg"> ▼ -121 The Mouse and the Motorcycle
-
 </span><span class="ansi-red-fg"> ▼ -31 The Lost Symbol
-
 </span><span class="ansi-green-fg"> ▲ +128 The Forsyte Saga
-
 </span><span class="ansi-red-fg"> ▼ -39 Gone Girl
-
 </span><span class="ansi-red-fg"> ▼ -33 The Lightning Thief
-
 </span><span class="ansi-green-fg"> ▲ +201 The Last Days of Pompeii
-
 </span><span class="ansi-green-fg"> ▲ +44 The Reader
-
 </span><span class="ansi-red-fg"> ▼ -78 Caddie Woodlawn
-
 </span><span class="ansi-red-fg"> ▼ -120 The Tale of Despereaux
-
 </span><span class="ansi-red-fg"> ▼ -10 The Girl Who Kicked the Hornet's Nest
-
 </span><span class="ansi-red-fg"> ▼ -109 Dear Mr. Henshaw
-
 </span><span class="ansi-red-fg"> ▼ -90 The Killer Angels
-
 </span><span class="ansi-green-fg"> ▲ +140 Chronicle of a Death Foretold
-
 </span><span class="ansi-red-fg"> ▼ -86 The Five People You Meet In Heaven
-
 </span><span class="ansi-green-fg"> ▲ +186 The Master and Margarita
-
 </span><span class="ansi-green-fg"> ▲ +93 Winesburg, Ohio
-
 </span><span class="ansi-red-fg"> ▼ -138 P Is for Peril
-
 </span><span class="ansi-red-fg"> ▼ -57 My Sister's Keeper
-
 </span><span class="ansi-green-fg"> ▲ +261 Barnaby Rudge
-
 </span><span class="ansi-green-fg"> ▲ +150 Howards End
-
 </span><span class="ansi-green-fg"> ▲ +4 The Broker
-
 </span><span class="ansi-red-fg"> ▼ -77 The Camel Club
-
 </span><span class="ansi-green-fg"> ▲ +131 The Rainbow
-
 </span><span class="ansi-green-fg"> ▲ +92 The Man In the Iron Mask
-
 </span><span class="ansi-green-fg"> ▲ +15 Mary Poppins
-
 </span><span class="ansi-green-fg"> ▲ +20 Artemis Fowl
-
 </span><span class="ansi-red-fg"> ▼ -50 Dear John
-
 </span><span class="ansi-red-fg"> ▼ -12 Cold Mountain
-
 </span><span class="ansi-red-fg"> ▼ -62 Flowers for Algernon
-
 </span><span class="ansi-red-fg"> ▼ -32 The Dark Is Rising
-
 </span><span class="ansi-green-fg"> ▲ +204 Resurrection
-
 </span><span class="ansi-red-fg"> ▼ -134 Fearless Fourteen
-
 </span><span class="ansi-green-fg"> ▲ +266 A Sentimental Journey Through France and Italy
-
 </span><span class="ansi-green-fg"> ▲ +15 The King of Torts
-
 </span><span class="ansi-red-fg"> ▼ -103 The Graveyard Book
-
 </span><span class="ansi-green-fg"> ▲ +145 The Quiet American
-
 </span><span class="ansi-green-fg"> ▲ +47 The Chamber
-
 </span><span class="ansi-green-fg"> ▲ +97 The English Patient
-
 </span><span class="ansi-red-fg"> ▼ -22 Snow Falling on Cedars
-
 </span><span class="ansi-red-fg"> ▼ -73 The Long Winter
-
 </span><span class="ansi-red-fg"> ▼ -84 Sarah, Plain and Tall
-
 </span><span class="ansi-red-fg"> ▼ -119 Cross Country
-
 </span><span class="ansi-green-fg"> ▲ +124 The Spy Who Came In from the Cold
-
 </span><span class="ansi-green-fg"> ▲ +28 A Game of Thrones
-
 </span><span class="ansi-green-fg"> ▲ +132 The Thorn Birds
-
 </span><span class="ansi-red-fg"> ▼ -66 Old Yeller
-
 </span><span class="ansi-red-fg"> ▼ -80 Ramona Quimby, Age 8
-
 </span><span class="ansi-green-fg"> ▲ +206 Death In Venice
-
 </span><span class="ansi-red-fg"> ▼ -54 By the Shores of Silver Lake
-
 </span><span class="ansi-green-fg"> ▲ +73 Inferno
-
 </span><span class="ansi-green-fg"> ▲ +86 Schindler's List
-
 </span><span class="ansi-red-fg"> ▼ -28 Jonathan Livingston Seagull
-
 </span><span class="ansi-red-fg"> ▼ -14 The Stand
-
 </span><span class="ansi-red-fg"> ▼ -47 The Last Juror
-
 </span><span class="ansi-red-fg"> ▼ -96 Shiloh
-
 </span><span class="ansi-green-fg"> ▲ +52 Girl With a Pearl Earring
-
 </span><span class="ansi-green-fg"> ▲ +152 The Murder of Roger Ackroyd
-
 </span><span class="ansi-green-fg"> ▲ +87 It
-
 </span><span class="ansi-green-fg"> ▲ +67 The Rainmaker
-
 </span><span class="ansi-red-fg"> ▼ -48 The Poisonwood Bible
-
 </span><span class="ansi-red-fg"> ▼ -28 The Indian in the Cupboard
-
 </span><span class="ansi-green-fg"> ▲ +136 The Maltese Falcon
-
 </span><span class="ansi-green-fg"> ▲ +196 The Warden
-
 </span><span class="ansi-green-fg"> ▲ +39 The Summons
-
 </span><span class="ansi-red-fg"> ▼ -85 Encyclopedia Brown: Boy Detective
-
 </span><span class="ansi-green-fg"> ▲ +31 The Time Traveler's Wife
-
 </span><span class="ansi-green-fg"> ▲ +78 The Incredible Journey
-
 </span><span class="ansi-green-fg"> ▲ +68 Daughter of Fortune
-
 </span><span class="ansi-green-fg"> ▲ +243 Shirley
-
 </span><span class="ansi-red-fg"> ▼ -89 Bud, Not Buddy
-
 </span><span class="ansi-green-fg"> ▲ +25 The Horse Whisperer
-
 </span><span class="ansi-green-fg"> ▲ +85 The Street Lawyer
-
 </span><span class="ansi-green-fg"> ▲ +230 Nausea
-
 </span><span class="ansi-green-fg"> ▲ +153 To Have and Have Not
-
 </span><span class="ansi-red-fg"> ▼ -7 The Bridges of Madison County
-
 </span><span class="ansi-green-fg"> ▲ +151 Anne of the Island
-
 </span><span class="ansi-green-fg"> ▲ +14 The Winter of Our Discontent
-
 </span><span class="ansi-green-fg"> ▲ +161 The Shining
-
 </span><span class="ansi-green-fg"> ▲ +214 The Tenant of Wildfell Hall
-
 </span><span class="ansi-red-fg"> ▼ -85 First Family
-
 </span><span class="ansi-green-fg"> ▲ +69 The Partner
-
 </span><span class="ansi-green-fg"> ▲ +68 The Girl on the Train
-
 </span><span class="ansi-green-fg"> ▲ +251 The Black Arrow: A Tale of the Two Roses
-
 </span><span class="ansi-red-fg"> ▼ -24 The Choice
-
 </span><span class="ansi-green-fg"> ▲ +113 The Virginian: A Horseman of the Plains
-
 </span><span class="ansi-red-fg"> ▼ -52 A Walk to Remember
-
 </span><span class="ansi-red-fg"> ▼ -35 The Maze Runner
-
 </span><span class="ansi-red-fg"> ▼ -56 The Westing Game
-
 </span><span class="ansi-red-fg"> ▼ -6 Misty of Chincoteague
-
 </span><span class="ansi-red-fg"> ▼ -41 Diary of a Wimpy Kid: The Last Straw
-
 </span><span class="ansi-green-fg"> ▲ +211 King Solomon's Mines
-
 </span><span class="ansi-red-fg"> ▼ -54 Jacob Have I Loved
-
 </span><span class="ansi-red-fg"> ▼ -24 Mrs. Frisby and the Rats of NIMH
-
 </span><span class="ansi-green-fg"> ▲ +156 Misery
-
 </span><span class="ansi-green-fg"> ▲ +42 The Cider House Rules
-
 </span><span class="ansi-red-fg"> ▼ -13 King of the Wind
-
 </span><span class="ansi-green-fg"> ▲ +63 The Once and Future King
-
 </span><span class="ansi-green-fg"> ▲ +92 The Witches
-
 </span><span class="ansi-green-fg"> ▲ +51 The Subtle Knife
-
 </span><span class="ansi-red-fg"> ▼ -61 When You Reach Me
-
 </span><span class="ansi-green-fg"> ▲ +161 Carrie
-
 </span><span class="ansi-green-fg"> ▲ +236 The Moon and Sixpence
-
 </span><span class="ansi-red-fg"> ▼ -67 The Higher Power of Lucky
-
 </span><span class="ansi-green-fg"> ▲ +213 Looking Backward, 2000-1887
-
 </span><span class="ansi-green-fg"> ▲ +178 The Wings of the Dove
-
 </span><span class="ansi-red-fg"> ▼ -50 The Summer of the Swans
-
 </span><span class="ansi-green-fg"> ▲ +151 Dangerous Liaisons
-
 </span><span class="ansi-green-fg"> ▲ +83 Jurassic Park
-
 </span><span class="ansi-red-fg"> ▼ -17 The Absolutely True Diary of a Part-time Indian
-
 </span><span class="ansi-red-fg"> ▼ -35 The Grey King
-
 </span><span class="ansi-green-fg"> ▲ +280 The Leopard
-
 </span><span class="ansi-green-fg"> ▲ +35 The Mammoth Hunters
-
 </span><span class="ansi-red-fg"> ▼ -26 The Trumpet of the Swan
-
 </span><span class="ansi-green-fg"> ▲ +19 The Lucky One
-
 </span><span class="ansi-green-fg"> ▲ +3 These Happy Golden Years
-
 </span><span class="ansi-green-fg"> ▲ +180 Arrowsmith
-
 </span><span class="ansi-red-fg"> ▼ -18 Julie of the Wolves
-
 </span><span class="ansi-green-fg"> ▲ +16 The Screwtape Letters
-
 </span><span class="ansi-green-fg"> ▲ +379 The Fall
-
 </span><span class="ansi-green-fg"> ▲ +12 The No. 1 Ladies' Detective Agency
-
 </span><span class="ansi-red-fg"> ▼ -44 Worst Case
-
 </span><span class="ansi-green-fg"> ▲ +169 Lost Horizon
-
 </span><span class="ansi-green-fg"> ▲ +59 The Gunslinger
-
 </span><span class="ansi-red-fg"> ▼ -18 The Slave Dancer
-
 </span><span class="ansi-red-fg"> ▼ -42 Harry Potter and the Half-Blood Prince
-
 </span><span class="ansi-green-fg"> ▲ +76 Inkheart
-
 </span><span class="ansi-red-fg"> ▼ -17 Ramona and her Father
-
 </span><span class="ansi-red-fg"> ▼ -6 Inkspell
-
 </span><span class="ansi-red-fg"> ▼ -4 Ramona the Pest
-
 </span><span class="ansi-green-fg"> ▲ +14 Walk Two Moons
-
 </span><span class="ansi-red-fg"> ▼ -35 Miss Peregrine's Home for Peculiar Children
-
 </span><span class="ansi-green-fg"> ▲ +42 The Chocolate War
-
 </span><span class="ansi-green-fg"> ▲ +114 Sophie's Choice
-
 </span><span class="ansi-green-fg"> ▲ +97 Looking for Alaska
-
 </span><span class="ansi-green-fg"> ▲ +236 Breakfast at Tiffany's
-
 </span><span class="ansi-green-fg"> ▲ +193 The Razor's Edge
-
 </span><span class="ansi-green-fg"> ▲ +9 Dreamcatcher
-
 </span><span class="ansi-green-fg"> ▲ +300 Orlando
-
 </span><span class="ansi-green-fg"> ▲ +20 The Things they Carried
-
 </span><span class="ansi-green-fg"> ▲ +25 Little Town on the Prairie
-
 </span><span class="ansi-green-fg"> ▲ +19 Nights in Rodanthe
-
 </span><span class="ansi-green-fg"> ▲ +102 The Amber Spyglass
-
 </span><span class="ansi-red-fg"> ▼ -12 The Miraculous Journey of Edward Tulane
-
 </span><span class="ansi-green-fg"> ▲ +234 Flatland
-
 </span><span class="ansi-red-fg"> ▼ -2 Diary of a Wimpy Kid
-
 </span><span class="ansi-green-fg"> ▲ +14 The Memory Keeper's Daughter
-
 </span><span class="ansi-green-fg"> ▲ +18 The Wedding
-
 </span><span class="ansi-green-fg"> ▲ +55 Fried Green Tomatoes at the Whistle-Stop Cafe
-
 </span><span class="ansi-green-fg"> ▲ +61 The Cricket in Times Square
-
 </span><span class="ansi-green-fg"> ▲ +84 The Phantom Tollbooth
-
 </span><span class="ansi-green-fg"> ▲ +350 Rob Roy
-
 </span><span class="ansi-green-fg"> ▲ +257 The Death of Ivan Ilych
-
 </span><span class="ansi-red-fg"> ▼ -15 Alex Cross's Trial
-
 </span><span class="ansi-green-fg"> ▲ +463 Kenilworth
-
 </span><span class="ansi-green-fg"> ▲ +389 The Life and Opinions of Tristram Shandy
-
 </span><span class="ansi-red-fg"> ▼ -1 M.C. Higgins, The Great
-
 </span><span class="ansi-green-fg"> ▲ +17 Call It Courage
-
 </span><span class="ansi-green-fg"> ▲ +21 Go Set a Watchman
-
 </span><span class="ansi-green-fg"> ▲ +81 Bleachers
-
 </span><span class="ansi-red-fg"> ▼ -10 Elijah of Buxton
-
 </span><span class="ansi-green-fg"> ▲ +2 Swimsuit
-
 </span><span class="ansi-green-fg"> ▲ +164 Cat's Cradle
-
 </span><span class="ansi-green-fg"> ▲ +159 The Caine Mutiny
-
 </span><span class="ansi-green-fg"> ▲ +236 The Heart of the Matter
-
 </span><span class="ansi-green-fg"> ▲ +52 Harriet, the Spy
-
 </span><span class="ansi-green-fg"> ▲ +271 Darkness at Noon
-
 </span><span class="ansi-green-fg"> ▲ +112 A Prayer for Owen Meany
-
 </span><span class="ansi-green-fg"> ▲ +143 The God of Small Things
-
 </span><span class="ansi-green-fg"> ▲ +87 The Associate
-
 </span><span class="ansi-green-fg"> ▲ +67 The Shack
-
 </span><span class="ansi-green-fg"> ▲ +240 The Naked and the Dead
-
 </span><span class="ansi-green-fg"> ▲ +60 The Sea of Monsters
-
 </span><span class="ansi-green-fg"> ▲ +146 Stranger in a Strange Land
-
 </span><span class="ansi-green-fg"> ▲ +23 Vision in White
-
 </span><span class="ansi-green-fg"> ▲ +22 The Whipping Boy
-
 </span><span class="ansi-green-fg"> ▲ +110 Room
-
 </span><span class="ansi-green-fg"> ▲ +127 Deception Point
 </span></pre>
 </div>
 </div>
 </div>
-<div id="b5816c73" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="14">
+<div id="7d10912a" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="14">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> df[df[<span class="st">"points_moved"</span>] <span class="op">&lt;=</span> <span class="dv">500</span>]</span>
@@ -2828,7 +1837,7 @@ PearsonRResult(statistic=np.float64(0.6985608812420623), pvalue=np.float64(1.116
 7                  5.0  </code></pre>
 </div>
 </div>
-<div id="41b9bf22" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="15">
+<div id="ec35fa7f" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="15">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'points_moved'</span>].mean()</span>
@@ -2840,7 +1849,7 @@ PearsonRResult(statistic=np.float64(0.6985608812420623), pvalue=np.float64(1.116
 </div>
 </div>
 <hr>
-<div id="3c5a248d" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="16">
+<div id="39a557d7" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="16">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> df.<span class="bu">apply</span>(<span class="kw">lambda</span> d: print_rankings(d, <span class="st">"oclc_holdings_rank"</span>), axis<span class="op">=</span><span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -2848,999 +1857,505 @@ PearsonRResult(statistic=np.float64(0.6985608812420623), pvalue=np.float64(1.116
 <div class="cell-output cell-output-stdout">
 <div class="ansi-escaped-output">
 <pre><span class="ansi-red-fg"> ▼ -8 Don Quixote
-
 </span><span class="ansi-red-fg"> ▼ -16 Alice's Adventures in Wonderland
-
 </span><span class="ansi-red-fg"> ▼ -3 The Adventures of Huckleberry Finn
-
 </span><span class="ansi-red-fg"> ▼ -3 The Adventures of Tom Sawyer
-
 </span><span class="ansi-green-fg"> ▲ +4 Treasure Island
-
 </span><span class="ansi-green-fg"> ▲ +4 Pride and Prejudice
-
 </span><span class="ansi-green-fg"> ▲ +2 Wuthering Heights
-
 </span><span class="ansi-green-fg"> ▲ +4 Jane Eyre
-
 </span><span class="ansi-green-fg"> ▲ +1 Moby Dick
-
 </span><span class="ansi-red-fg"> ▼ -4 The Scarlet Letter
-
 </span><span class="ansi-red-fg"> ▼ -14 Gulliver's Travels
-
 </span><span class="ansi-red-fg"> ▼ -16 The Pilgrim's Progress
-
 </span><span class="ansi-red-fg"> ▼ -3 A Christmas Carol
-
 </span><span class="ansi-green-fg"> ▲ +3 David Copperfield
-
 </span><span class="ansi-green-fg"> ▲ +3 A Tale of Two Cities
-
 </span><span class="ansi-green-fg"> ▲ +6 Little Women
-
 </span><span class="ansi-green-fg"> ▲ +4 Great Expectations
-
 </span><span class="ansi-red-fg"> ▼ -17 The Hobbit, or, There and Back Again
-
 </span><span class="ansi-green-fg"> ▲ +4 Frankenstein, or, the Modern Prometheus
-
 </span><span class="ansi-green-fg"> ▲ +3 Oliver Twist
-
 </span><span class="ansi-black-fg"> ● 0 Uncle Tom's Cabin
-
 </span><span class="ansi-red-fg"> ▼ -43 Crime and Punishment
-
 </span><span class="ansi-red-fg"> ▼ -16 Madame Bovary: Patterns of Provincial life
-
 </span><span class="ansi-red-fg"> ▼ -438 The Return of the King
-
 </span><span class="ansi-red-fg"> ▼ -2 Dracula
-
 </span><span class="ansi-green-fg"> ▲ +6 The Three Musketeers
-
 </span><span class="ansi-red-fg"> ▼ -58 Brave New World
-
 </span><span class="ansi-red-fg"> ▼ -116 War and Peace
-
 </span><span class="ansi-green-fg"> ▲ +3 To Kill a Mockingbird
-
 </span><span class="ansi-red-fg"> ▼ -160 The Wizard of Oz
-
 </span><span class="ansi-green-fg"> ▲ +9 Les Misérables
-
 </span><span class="ansi-red-fg"> ▼ -27 The Secret Garden
-
 </span><span class="ansi-green-fg"> ▲ +4 Animal Farm
-
 </span><span class="ansi-green-fg"> ▲ +11 The Great Gatsby
-
 </span><span class="ansi-red-fg"> ▼ -32 The Little Prince
-
 </span><span class="ansi-red-fg"> ▼ -8 The Call of the Wild
-
 </span><span class="ansi-green-fg"> ▲ +1 20,000 Leagues Under the Sea
-
 </span><span class="ansi-green-fg"> ▲ +14 Anna Karenina
-
 </span><span class="ansi-red-fg"> ▼ -14 The Wind in the Willows
-
 </span><span class="ansi-red-fg"> ▼ -2 The Picture of Dorian Gray
-
 </span><span class="ansi-green-fg"> ▲ +9 The Grapes of Wrath
-
 </span><span class="ansi-red-fg"> ▼ -5 Sense and Sensibility
-
 </span><span class="ansi-red-fg"> ▼ -44 The Last of the Mohicans
-
 </span><span class="ansi-green-fg"> ▲ +6 Tess of the d'Urbervilles
-
 </span><span class="ansi-green-fg"> ▲ +15 Harry Potter and the Sorcerer's Stone
-
 </span><span class="ansi-red-fg"> ▼ -17 Heidi
-
 </span><span class="ansi-red-fg"> ▼ -2 Ulysses
-
 </span><span class="ansi-red-fg"> ▼ -424 The Complete Sherlock Holmes
-
 </span><span class="ansi-red-fg"> ▼ -7 The Count of Monte Cristo
-
 </span><span class="ansi-red-fg"> ▼ -2 The Old Man and the Sea
-
 </span><span class="ansi-black-fg"> ● 0 The Lion, the Witch, and the Wardrobe
-
 </span><span class="ansi-green-fg"> ▲ +21 The Hunchback of Notre Dame
-
 </span><span class="ansi-red-fg"> ▼ -416 Pinocchio
-
 </span><span class="ansi-red-fg"> ▼ -147 One Hundred Years of Solitude
-
 </span><span class="ansi-green-fg"> ▲ +15 Ivanhoe
-
 </span><span class="ansi-red-fg"> ▼ -30 The Red Badge of Courage
-
 </span><span class="ansi-green-fg"> ▲ +7 Anne of Green Gables
-
 </span><span class="ansi-red-fg"> ▼ -44 Black Beauty
-
 </span><span class="ansi-red-fg"> ▼ -97 Peter Pan
-
 </span><span class="ansi-green-fg"> ▲ +6 A Farewell to Arms
-
 </span><span class="ansi-red-fg"> ▼ -27 The House of the Seven Gables
-
 </span><span class="ansi-green-fg"> ▲ +4 Lord of the Flies
-
 </span><span class="ansi-red-fg"> ▼ -11 The Prince and the Pauper
-
 </span><span class="ansi-red-fg"> ▼ -7 A Portrait of the Artist as a Young Man
-
 </span><span class="ansi-red-fg"> ▼ -12 Lord Jim
-
 </span><span class="ansi-green-fg"> ▲ +23 Harry Potter and the Chamber of Secrets
-
 </span><span class="ansi-green-fg"> ▲ +8 The Stranger
-
 </span><span class="ansi-black-fg"> ● 0 The Trial
-
 </span><span class="ansi-red-fg"> ▼ -34 Lady Chatterley's Lover
-
 </span><span class="ansi-red-fg"> ▼ -423 Kidnapped: The Adventures of David Balfour
-
 </span><span class="ansi-red-fg"> ▼ -9 The Catcher in the Rye
-
 </span><span class="ansi-red-fg"> ▼ -10 Fahrenheit 451
-
 </span><span class="ansi-red-fg"> ▼ -24 A Journey to the Center of the Earth
-
 </span><span class="ansi-red-fg"> ▼ -4 Vanity Fair
-
 </span><span class="ansi-green-fg"> ▲ +10 All Quiet on the Western Front
-
 </span><span class="ansi-red-fg"> ▼ -24 Gone with the Wind
-
 </span><span class="ansi-red-fg"> ▼ -2 My Ántonia
-
 </span><span class="ansi-green-fg"> ▲ +46 Of Mice and Men
-
 </span><span class="ansi-green-fg"> ▲ +12 The Vicar of Wakefield
-
 </span><span class="ansi-green-fg"> ▲ +6 A Connecticut Yankee in King Arthur's Court
-
 </span><span class="ansi-green-fg"> ▲ +37 White Fang
-
 </span><span class="ansi-red-fg"> ▼ -29 Fathers and Sons
-
 </span><span class="ansi-red-fg"> ▼ -181 Doctor Zhivago
-
 </span><span class="ansi-green-fg"> ▲ +13 The Decameron
-
 </span><span class="ansi-green-fg"> ▲ +24 Nineteen Eighty-Four
-
 </span><span class="ansi-red-fg"> ▼ -16 The Jungle
-
 </span><span class="ansi-red-fg"> ▼ -12 The Da Vinci Code
-
 </span><span class="ansi-green-fg"> ▲ +86 Persuasion
-
 </span><span class="ansi-green-fg"> ▲ +8 Mansfield Park
-
 </span><span class="ansi-green-fg"> ▲ +43 Candide
-
 </span><span class="ansi-green-fg"> ▲ +3 For Whom the Bell Tolls
-
 </span><span class="ansi-red-fg"> ▼ -13 Far from the Madding Crowd
-
 </span><span class="ansi-red-fg"> ▼ -77 The Fellowship of the Ring
-
 </span><span class="ansi-red-fg"> ▼ -2 The Return of the Native
-
 </span><span class="ansi-red-fg"> ▼ -9 Sons and Lovers
-
 </span><span class="ansi-green-fg"> ▲ +2 Charlotte's Web
-
 </span><span class="ansi-red-fg"> ▼ -15 The Swiss Family Robinson
-
 </span><span class="ansi-green-fg"> ▲ +5 Bleak House
-
 </span><span class="ansi-green-fg"> ▲ +10 Père Goriot
-
 </span><span class="ansi-green-fg"> ▲ +8 Utopia
-
 </span><span class="ansi-green-fg"> ▲ +24 The History of Tom Jones, a Foundling
-
 </span><span class="ansi-green-fg"> ▲ +46 Harry Potter and the Prisoner of Azkaban
-
 </span><span class="ansi-red-fg"> ▼ -4 Kim
-
 </span><span class="ansi-red-fg"> ▼ -103 The Sound and the Fury
-
 </span><span class="ansi-green-fg"> ▲ +33 Harry Potter and the Goblet of Fire
-
 </span><span class="ansi-black-fg"> ● 0 The Mill on the Floss
-
 </span><span class="ansi-green-fg"> ▲ +44 A Wrinkle in Time
-
 </span><span class="ansi-red-fg"> ▼ -6 The Hound of the Baskervilles
-
 </span><span class="ansi-red-fg"> ▼ -115 The Two Towers
-
 </span><span class="ansi-red-fg"> ▼ -11 The War of the Worlds
-
 </span><span class="ansi-green-fg"> ▲ +3 Middlemarch
-
 </span><span class="ansi-red-fg"> ▼ -6 The Age of Innocence
-
 </span><span class="ansi-black-fg"> ● 0 The Color Purple
-
 </span><span class="ansi-red-fg"> ▼ -13 Northanger Abbey
-
 </span><span class="ansi-red-fg"> ▼ -29 East of Eden
-
 </span><span class="ansi-red-fg"> ▼ -59 On the Road
-
 </span><span class="ansi-red-fg"> ▼ -3 Catch-22
-
 </span><span class="ansi-green-fg"> ▲ +82 Around the World in Eighty Days
-
 </span><span class="ansi-red-fg"> ▼ -3 Hard Times
-
 </span><span class="ansi-green-fg"> ▲ +10 Beloved
-
 </span><span class="ansi-green-fg"> ▲ +6 Mrs. Dalloway
-
 </span><span class="ansi-red-fg"> ▼ -3 To the Lighthouse
-
 </span><span class="ansi-red-fg"> ▼ -6 The Magician's Nephew
-
 </span><span class="ansi-green-fg"> ▲ +29 Harry Potter and the Order of the Phoenix
-
 </span><span class="ansi-green-fg"> ▲ +71 The Sun Also Rises
-
 </span><span class="ansi-red-fg"> ▼ -4 The Good Earth
-
 </span><span class="ansi-green-fg"> ▲ +52 Silas Marner
-
 </span><span class="ansi-green-fg"> ▲ +4 Love in the Time of Cholera
-
 </span><span class="ansi-red-fg"> ▼ -7 Rebecca
-
 </span><span class="ansi-red-fg"> ▼ -3 Jude the Obscure
-
 </span><span class="ansi-red-fg"> ▼ -62 Twilight
-
 </span><span class="ansi-black-fg"> ● 0 A Passage to India
-
 </span><span class="ansi-green-fg"> ▲ +17 The Plague
-
 </span><span class="ansi-red-fg"> ▼ -342 Nicholas Nickleby
-
 </span><span class="ansi-green-fg"> ▲ +102 The Pearl
-
 </span><span class="ansi-red-fg"> ▼ -6 Ethan Frome
-
 </span><span class="ansi-green-fg"> ▲ +11 The Tale of Genji
-
 </span><span class="ansi-green-fg"> ▲ +21 The Giver
-
 </span><span class="ansi-red-fg"> ▼ -2 The Alchemist
-
 </span><span class="ansi-red-fg"> ▼ -61 The Strange Case of Dr. Jekyll and Mr. Hyde
-
 </span><span class="ansi-red-fg"> ▼ -39 Robinson Crusoe
-
 </span><span class="ansi-red-fg"> ▼ -6 Tender is the Night
-
 </span><span class="ansi-red-fg"> ▼ -45 The Idiot
-
 </span><span class="ansi-green-fg"> ▲ +4 Hatchet
-
 </span><span class="ansi-red-fg"> ▼ -16 The Kite Runner
-
 </span><span class="ansi-green-fg"> ▲ +11 One Flew Over the Cuckoo's Nest
-
 </span><span class="ansi-green-fg"> ▲ +38 The Portrait of a Lady
-
 </span><span class="ansi-green-fg"> ▲ +14 The Outsiders
-
 </span><span class="ansi-red-fg"> ▼ -8 Ben-Hur
-
 </span><span class="ansi-red-fg"> ▼ -53 The Mayor of Casterbridge
-
 </span><span class="ansi-black-fg"> ● 0 Cry, The Beloved Country
-
 </span><span class="ansi-red-fg"> ▼ -24 The Last Battle
-
 </span><span class="ansi-red-fg"> ▼ -25 Captains Courageous
-
 </span><span class="ansi-green-fg"> ▲ +7 The Castle
-
 </span><span class="ansi-green-fg"> ▲ +86 The Metamorphosis
-
 </span><span class="ansi-green-fg"> ▲ +37 The Magic Mountain (Der Zauberberg)
-
 </span><span class="ansi-green-fg"> ▲ +12 James and the Giant Peach
-
 </span><span class="ansi-red-fg"> ▼ -1 The Horse and His Boy
-
 </span><span class="ansi-green-fg"> ▲ +4 The Voyage of the Dawn Treader
-
 </span><span class="ansi-green-fg"> ▲ +15 The Bell Jar
-
 </span><span class="ansi-red-fg"> ▼ -5 Women in Love
-
 </span><span class="ansi-green-fg"> ▲ +3 The Yearling
-
 </span><span class="ansi-green-fg"> ▲ +11 O Pioneers!
-
 </span><span class="ansi-green-fg"> ▲ +74 The Handmaid's Tale
-
 </span><span class="ansi-green-fg"> ▲ +3 The Moonstone
-
 </span><span class="ansi-green-fg"> ▲ +13 The Old Curiosity Shop
-
 </span><span class="ansi-red-fg"> ▼ -6 Little Dorrit
-
 </span><span class="ansi-red-fg"> ▼ -36 Prince Caspian: The Return to Narnia
-
 </span><span class="ansi-green-fg"> ▲ +8 Sister Carrie
-
 </span><span class="ansi-green-fg"> ▲ +7 The Silver Chair
-
 </span><span class="ansi-green-fg"> ▲ +7 The Hunger Games
-
 </span><span class="ansi-green-fg"> ▲ +1 This Side of Paradise
-
 </span><span class="ansi-green-fg"> ▲ +84 Eugénie Grandet
-
 </span><span class="ansi-red-fg"> ▼ -2 Of Human Bondage
-
 </span><span class="ansi-red-fg"> ▼ -274 Dream of the Red Chamber
-
 </span><span class="ansi-red-fg"> ▼ -6 Life of Pi
-
 </span><span class="ansi-green-fg"> ▲ +47 Harry Potter and the Deathly Hallows
-
 </span><span class="ansi-green-fg"> ▲ +29 Invisible Man
-
 </span><span class="ansi-green-fg"> ▲ +9 Steppenwolf
-
 </span><span class="ansi-green-fg"> ▲ +98 The Sorrows of Young Werther
-
 </span><span class="ansi-green-fg"> ▲ +33 Bridge to Terabithia
-
 </span><span class="ansi-green-fg"> ▲ +46 The Invisible Man
-
 </span><span class="ansi-green-fg"> ▲ +32 Holes
-
 </span><span class="ansi-green-fg"> ▲ +57 Siddhartha
-
 </span><span class="ansi-red-fg"> ▼ -10 A Tree Grows in Brooklyn
-
 </span><span class="ansi-green-fg"> ▲ +169 Through the Looking-Glass, and What Alice Found There
-
 </span><span class="ansi-red-fg"> ▼ -4 In Cold Blood
-
 </span><span class="ansi-green-fg"> ▲ +7 The House of the Spirits
-
 </span><span class="ansi-green-fg"> ▲ +9 Adam Bede
-
 </span><span class="ansi-red-fg"> ▼ -37 The Betrothed
-
 </span><span class="ansi-red-fg"> ▼ -7 The Book Thief
-
 </span><span class="ansi-green-fg"> ▲ +35 Their Eyes Were Watching God
-
 </span><span class="ansi-red-fg"> ▼ -18 One Day in the Life of Ivan Denisovich
-
 </span><span class="ansi-green-fg"> ▲ +150 The Sea Wolf
-
 </span><span class="ansi-green-fg"> ▲ +30 Catching Fire
-
 </span><span class="ansi-green-fg"> ▲ +6 Roll of Thunder, Hear My Cry
-
 </span><span class="ansi-green-fg"> ▲ +8 Death Comes for the Archbishop
-
 </span><span class="ansi-green-fg"> ▲ +12 The House of Mirth
-
 </span><span class="ansi-green-fg"> ▲ +16 Light in August
-
 </span><span class="ansi-red-fg"> ▼ -268 The Pickwick Papers
-
 </span><span class="ansi-green-fg"> ▲ +23 Remembrance of Things Past
-
 </span><span class="ansi-red-fg"> ▼ -291 Barchester Towers and the Warden
-
 </span><span class="ansi-red-fg"> ▼ -4 The Bridge of San Luis Rey
-
 </span><span class="ansi-red-fg"> ▼ -5 The Help
-
 </span><span class="ansi-green-fg"> ▲ +12 Murder on the Orient Express
-
 </span><span class="ansi-red-fg"> ▼ -46 The Lovely Bones
-
 </span><span class="ansi-red-fg"> ▼ -181 The Appeal
-
 </span><span class="ansi-green-fg"> ▲ +14 Dombey And Son
-
 </span><span class="ansi-red-fg"> ▼ -253 Slaughterhouse-Five
-
 </span><span class="ansi-green-fg"> ▲ +7 An American Tragedy
-
 </span><span class="ansi-green-fg"> ▲ +43 The Bluest Eye
-
 </span><span class="ansi-green-fg"> ▲ +16 Little House In the Big Woods
-
 </span><span class="ansi-red-fg"> ▼ -1 Pippi Longstocking
-
 </span><span class="ansi-green-fg"> ▲ +13 Germinal
-
 </span><span class="ansi-red-fg"> ▼ -1 The Heart Is a Lonely Hunter
-
 </span><span class="ansi-red-fg"> ▼ -10 The Woman In White
-
 </span><span class="ansi-red-fg"> ▼ -227 Absalom, Absalom!
-
 </span><span class="ansi-red-fg"> ▼ -114 A Painted House
-
 </span><span class="ansi-black-fg"> ● 0 The Girl With the Dragon Tattoo
-
 </span><span class="ansi-red-fg"> ▼ -42 A Room With a View
-
 </span><span class="ansi-green-fg"> ▲ +9 Watership Down
-
 </span><span class="ansi-red-fg"> ▼ -22 Memoirs of a Geisha
-
 </span><span class="ansi-green-fg"> ▲ +10 Our Mutual Friend
-
 </span><span class="ansi-green-fg"> ▲ +3 Babbitt
-
 </span><span class="ansi-green-fg"> ▲ +87 The Red Pony
-
 </span><span class="ansi-green-fg"> ▲ +59 All the King's Men
-
 </span><span class="ansi-green-fg"> ▲ +19 Things Fall Apart
-
 </span><span class="ansi-red-fg"> ▼ -3 Lorna Doone
-
 </span><span class="ansi-green-fg"> ▲ +7 Johnny Tremain
-
 </span><span class="ansi-green-fg"> ▲ +1 Anne of Avonlea
-
 </span><span class="ansi-green-fg"> ▲ +11 Tuck Everlasting
-
 </span><span class="ansi-red-fg"> ▼ -9 The BFG
-
 </span><span class="ansi-red-fg"> ▼ -14 Cannery Row
-
 </span><span class="ansi-red-fg"> ▼ -17 The Joy Luck Club
-
 </span><span class="ansi-green-fg"> ▲ +25 The Silmarillion
-
 </span><span class="ansi-red-fg"> ▼ -10 Roots
-
 </span><span class="ansi-green-fg"> ▲ +40 Little House on the Prairie
-
 </span><span class="ansi-green-fg"> ▲ +21 Native Son
-
 </span><span class="ansi-green-fg"> ▲ +15 Stuart Little
-
 </span><span class="ansi-red-fg"> ▼ -246 Cross Fire
-
 </span><span class="ansi-green-fg"> ▲ +8 The Power and the Glory
-
 </span><span class="ansi-green-fg"> ▲ +6 A Clockwork Orange
-
 </span><span class="ansi-green-fg"> ▲ +6 The Phantom of the Opera
-
 </span><span class="ansi-red-fg"> ▼ -15 The Martian Chronicles
-
 </span><span class="ansi-green-fg"> ▲ +11 The Road
-
 </span><span class="ansi-green-fg"> ▲ +11 The Way of All Flesh
-
 </span><span class="ansi-red-fg"> ▼ -219 Diary of a Wimpy Kid: The Long Haul
-
 </span><span class="ansi-green-fg"> ▲ +23 Villette
-
 </span><span class="ansi-red-fg"> ▼ -23 The Curious Incident of the Dog In the Night-Time
-
 </span><span class="ansi-green-fg"> ▲ +153 The Mysterious Island
-
 </span><span class="ansi-green-fg"> ▲ +21 Song of Solomon
-
 </span><span class="ansi-green-fg"> ▲ +10 Nana
-
 </span><span class="ansi-red-fg"> ▼ -48 Quo Vadis
-
 </span><span class="ansi-black-fg"> ● 0 Main Street
-
 </span><span class="ansi-green-fg"> ▲ +83 Matilda
-
 </span><span class="ansi-red-fg"> ▼ -225 Lolita
-
 </span><span class="ansi-red-fg"> ▼ -68 Paper Towns
-
 </span><span class="ansi-green-fg"> ▲ +8 Sounder
-
 </span><span class="ansi-green-fg"> ▲ +1 Are You There God? It's Me, Margaret
-
 </span><span class="ansi-green-fg"> ▲ +5 The Notebook
-
 </span><span class="ansi-green-fg"> ▲ +21 From the Mixed-Up Files of Mrs. Basil E. Frankweiler
-
 </span><span class="ansi-green-fg"> ▲ +17 Atlas Shrugged
-
 </span><span class="ansi-green-fg"> ▲ +14 The Fountainhead
-
 </span><span class="ansi-green-fg"> ▲ +36 Number the Stars
-
 </span><span class="ansi-red-fg"> ▼ -75 The Firm
-
 </span><span class="ansi-green-fg"> ▲ +2 Swann's Way
-
 </span><span class="ansi-green-fg"> ▲ +28 Ender's Game
-
 </span><span class="ansi-green-fg"> ▲ +36 The Name of the Rose
-
 </span><span class="ansi-red-fg"> ▼ -40 A Time to Kill
-
 </span><span class="ansi-red-fg"> ▼ -10 Water for Elephants
-
 </span><span class="ansi-green-fg"> ▲ +134 The Time Machine
-
 </span><span class="ansi-red-fg"> ▼ -134 Eragon
-
 </span><span class="ansi-red-fg"> ▼ -62 The Hitchhiker's Guide to the Galaxy
-
 </span><span class="ansi-red-fg"> ▼ -180 Buddenbrooks
-
 </span><span class="ansi-green-fg"> ▲ +9 A Thousand Splendid Suns
-
 </span><span class="ansi-green-fg"> ▲ +6 The Witch of Blackbird Pond
-
 </span><span class="ansi-red-fg"> ▼ -84 And Then There Were None
-
 </span><span class="ansi-green-fg"> ▲ +11 A Separate Peace
-
 </span><span class="ansi-red-fg"> ▼ -11 Breaking Dawn
-
 </span><span class="ansi-green-fg"> ▲ +75 As I Lay Dying
-
 </span><span class="ansi-red-fg"> ▼ -2 The Girl Who Played With Fire
-
 </span><span class="ansi-red-fg"> ▼ -5 Where the Red Fern Grows
-
 </span><span class="ansi-red-fg"> ▼ -36 Le Morte D'Arthur
-
 </span><span class="ansi-green-fg"> ▲ +46 Mockingjay
-
 </span><span class="ansi-green-fg"> ▲ +8 The Pillars of the Earth
-
 </span><span class="ansi-red-fg"> ▼ -25 Persian Letters
-
 </span><span class="ansi-red-fg"> ▼ -46 The Client
-
 </span><span class="ansi-green-fg"> ▲ +27 Sula
-
 </span><span class="ansi-green-fg"> ▲ +14 Tales of a Fourth Grade Nothing
-
 </span><span class="ansi-red-fg"> ▼ -97 The Merry Adventures of Robin Hood of Great Renown In Nottinghamshire
-
 </span><span class="ansi-green-fg"> ▲ +43 Tortilla Flat
-
 </span><span class="ansi-green-fg"> ▲ +19 Look Homeward, Angel
-
 </span><span class="ansi-red-fg"> ▼ -17 The Mystery of Edwin Drood
-
 </span><span class="ansi-red-fg"> ▼ -135 Brideshead Revisited
-
 </span><span class="ansi-red-fg"> ▼ -79 The Pelican Brief
-
 </span><span class="ansi-green-fg"> ▲ +3 Atonement
-
 </span><span class="ansi-green-fg"> ▲ +18 Washington Square
-
 </span><span class="ansi-red-fg"> ▼ -184 Like Water for Chocolate
-
 </span><span class="ansi-red-fg"> ▼ -55 The Golden Compass
-
 </span><span class="ansi-green-fg"> ▲ +15 The Secret Life of Bees
-
 </span><span class="ansi-green-fg"> ▲ +41 The Fault In Our Stars
-
 </span><span class="ansi-green-fg"> ▲ +31 Nostromo
-
 </span><span class="ansi-green-fg"> ▲ +35 Finnegans Wake
-
 </span><span class="ansi-green-fg"> ▲ +6 The Brethren
-
 </span><span class="ansi-green-fg"> ▲ +40 Coraline
-
 </span><span class="ansi-green-fg"> ▲ +88 Heart of Darkness
-
 </span><span class="ansi-green-fg"> ▲ +18 On the Banks of Plum Creek
-
 </span><span class="ansi-red-fg"> ▼ -35 Rebecca of Sunnybrook Farm
-
 </span><span class="ansi-green-fg"> ▲ +25 The Ambassadors
-
 </span><span class="ansi-green-fg"> ▲ +19 The Secret Agent
-
 </span><span class="ansi-red-fg"> ▼ -101 The House on Mango Street
-
 </span><span class="ansi-green-fg"> ▲ +43 Go Tell It on the Mountain
-
 </span><span class="ansi-red-fg"> ▼ -4 The Testament
-
 </span><span class="ansi-red-fg"> ▼ -52 The Clan of the Cave Bear
-
 </span><span class="ansi-green-fg"> ▲ +34 Cranford
-
 </span><span class="ansi-green-fg"> ▲ +73 Because of Winn-Dixie
-
 </span><span class="ansi-green-fg"> ▲ +18 My Side of the Mountain
-
 </span><span class="ansi-red-fg"> ▼ -89 The Runaway Jury
-
 </span><span class="ansi-red-fg"> ▼ -4 The Mouse and the Motorcycle
-
 </span><span class="ansi-green-fg"> ▲ +23 The Lost Symbol
-
 </span><span class="ansi-green-fg"> ▲ +26 The Forsyte Saga
-
 </span><span class="ansi-green-fg"> ▲ +17 Gone Girl
-
 </span><span class="ansi-green-fg"> ▲ +70 The Lightning Thief
-
 </span><span class="ansi-red-fg"> ▼ -58 The Last Days of Pompeii
-
 </span><span class="ansi-green-fg"> ▲ +19 The Reader
-
 </span><span class="ansi-green-fg"> ▲ +23 Caddie Woodlawn
-
 </span><span class="ansi-green-fg"> ▲ +41 The Tale of Despereaux
-
 </span><span class="ansi-red-fg"> ▼ -20 The Girl Who Kicked the Hornet's Nest
-
 </span><span class="ansi-green-fg"> ▲ +15 Dear Mr. Henshaw
-
 </span><span class="ansi-green-fg"> ▲ +17 The Killer Angels
-
 </span><span class="ansi-green-fg"> ▲ +35 Chronicle of a Death Foretold
-
 </span><span class="ansi-green-fg"> ▲ +24 The Five People You Meet In Heaven
-
 </span><span class="ansi-green-fg"> ▲ +29 The Master and Margarita
-
 </span><span class="ansi-red-fg"> ▼ -107 Winesburg, Ohio
-
 </span><span class="ansi-red-fg"> ▼ -136 P Is for Peril
-
 </span><span class="ansi-green-fg"> ▲ +6 My Sister's Keeper
-
 </span><span class="ansi-green-fg"> ▲ +215 Barnaby Rudge
-
 </span><span class="ansi-green-fg"> ▲ +82 Howards End
-
 </span><span class="ansi-green-fg"> ▲ +32 The Broker
-
 </span><span class="ansi-red-fg"> ▼ -133 The Camel Club
-
 </span><span class="ansi-green-fg"> ▲ +19 The Rainbow
-
 </span><span class="ansi-red-fg"> ▼ -48 The Man In the Iron Mask
-
 </span><span class="ansi-red-fg"> ▼ -120 Mary Poppins
-
 </span><span class="ansi-green-fg"> ▲ +62 Artemis Fowl
-
 </span><span class="ansi-green-fg"> ▲ +8 Dear John
-
 </span><span class="ansi-green-fg"> ▲ +8 Cold Mountain
-
 </span><span class="ansi-green-fg"> ▲ +1 Flowers for Algernon
-
 </span><span class="ansi-red-fg"> ▼ -1 The Dark Is Rising
-
 </span><span class="ansi-red-fg"> ▼ -116 Resurrection
-
 </span><span class="ansi-red-fg"> ▼ -128 Fearless Fourteen
-
 </span><span class="ansi-green-fg"> ▲ +167 A Sentimental Journey Through France and Italy
-
 </span><span class="ansi-green-fg"> ▲ +24 The King of Torts
-
 </span><span class="ansi-green-fg"> ▲ +96 The Graveyard Book
-
 </span><span class="ansi-green-fg"> ▲ +28 The Quiet American
-
 </span><span class="ansi-red-fg"> ▼ -5 The Chamber
-
 </span><span class="ansi-red-fg"> ▼ -1 The English Patient
-
 </span><span class="ansi-red-fg"> ▼ -65 Snow Falling on Cedars
-
 </span><span class="ansi-green-fg"> ▲ +42 The Long Winter
-
 </span><span class="ansi-green-fg"> ▲ +85 Sarah, Plain and Tall
-
 </span><span class="ansi-red-fg"> ▼ -120 Cross Country
-
 </span><span class="ansi-red-fg"> ▼ -15 The Spy Who Came In from the Cold
-
 </span><span class="ansi-red-fg"> ▼ -32 A Game of Thrones
-
 </span><span class="ansi-red-fg"> ▼ -7 The Thorn Birds
-
 </span><span class="ansi-green-fg"> ▲ +52 Old Yeller
-
 </span><span class="ansi-green-fg"> ▲ +63 Ramona Quimby, Age 8
-
 </span><span class="ansi-red-fg"> ▼ -110 Death In Venice
-
 </span><span class="ansi-green-fg"> ▲ +52 By the Shores of Silver Lake
-
 </span><span class="ansi-green-fg"> ▲ +23 Inferno
-
 </span><span class="ansi-green-fg"> ▲ +75 Schindler's List
-
 </span><span class="ansi-red-fg"> ▼ -107 Jonathan Livingston Seagull
-
 </span><span class="ansi-red-fg"> ▼ -118 The Stand
-
 </span><span class="ansi-red-fg"> ▼ -44 The Last Juror
-
 </span><span class="ansi-green-fg"> ▲ +55 Shiloh
-
 </span><span class="ansi-green-fg"> ▲ +7 Girl With a Pearl Earring
-
 </span><span class="ansi-green-fg"> ▲ +11 The Murder of Roger Ackroyd
-
 </span><span class="ansi-green-fg"> ▲ +84 It
-
 </span><span class="ansi-green-fg"> ▲ +43 The Rainmaker
-
 </span><span class="ansi-green-fg"> ▲ +47 The Poisonwood Bible
-
 </span><span class="ansi-green-fg"> ▲ +16 The Indian in the Cupboard
-
 </span><span class="ansi-red-fg"> ▼ -62 The Maltese Falcon
-
 </span><span class="ansi-green-fg"> ▲ +45 The Warden
-
 </span><span class="ansi-green-fg"> ▲ +31 The Summons
-
 </span><span class="ansi-red-fg"> ▼ -107 Encyclopedia Brown: Boy Detective
-
 </span><span class="ansi-red-fg"> ▼ -9 The Time Traveler's Wife
-
 </span><span class="ansi-green-fg"> ▲ +27 The Incredible Journey
-
 </span><span class="ansi-green-fg"> ▲ +33 Daughter of Fortune
-
 </span><span class="ansi-green-fg"> ▲ +63 Shirley
-
 </span><span class="ansi-green-fg"> ▲ +7 Bud, Not Buddy
-
 </span><span class="ansi-red-fg"> ▼ -72 The Horse Whisperer
-
 </span><span class="ansi-green-fg"> ▲ +22 The Street Lawyer
-
 </span><span class="ansi-green-fg"> ▲ +70 Nausea
-
 </span><span class="ansi-red-fg"> ▼ -5 To Have and Have Not
-
 </span><span class="ansi-red-fg"> ▼ -64 The Bridges of Madison County
-
 </span><span class="ansi-green-fg"> ▲ +17 Anne of the Island
-
 </span><span class="ansi-green-fg"> ▲ +53 The Winter of Our Discontent
-
 </span><span class="ansi-green-fg"> ▲ +69 The Shining
-
 </span><span class="ansi-red-fg"> ▼ -3 The Tenant of Wildfell Hall
-
 </span><span class="ansi-red-fg"> ▼ -90 First Family
-
 </span><span class="ansi-red-fg"> ▼ -19 The Partner
-
 </span><span class="ansi-green-fg"> ▲ +124 The Girl on the Train
-
 </span><span class="ansi-green-fg"> ▲ +28 The Black Arrow: A Tale of the Two Roses
-
 </span><span class="ansi-green-fg"> ▲ +8 The Choice
-
 </span><span class="ansi-green-fg"> ▲ +15 The Virginian: A Horseman of the Plains
-
 </span><span class="ansi-red-fg"> ▼ -46 A Walk to Remember
-
 </span><span class="ansi-green-fg"> ▲ +67 The Maze Runner
-
 </span><span class="ansi-green-fg"> ▲ +66 The Westing Game
-
 </span><span class="ansi-green-fg"> ▲ +23 Misty of Chincoteague
-
 </span><span class="ansi-green-fg"> ▲ +121 Diary of a Wimpy Kid: The Last Straw
-
 </span><span class="ansi-red-fg"> ▼ -30 King Solomon's Mines
-
 </span><span class="ansi-green-fg"> ▲ +11 Jacob Have I Loved
-
 </span><span class="ansi-green-fg"> ▲ +84 Mrs. Frisby and the Rats of NIMH
-
 </span><span class="ansi-green-fg"> ▲ +31 Misery
-
 </span><span class="ansi-red-fg"> ▼ -24 The Cider House Rules
-
 </span><span class="ansi-green-fg"> ▲ +41 King of the Wind
-
 </span><span class="ansi-green-fg"> ▲ +31 The Once and Future King
-
 </span><span class="ansi-green-fg"> ▲ +56 The Witches
-
 </span><span class="ansi-green-fg"> ▲ +48 The Subtle Knife
-
 </span><span class="ansi-green-fg"> ▲ +73 When You Reach Me
-
 </span><span class="ansi-green-fg"> ▲ +19 Carrie
-
 </span><span class="ansi-green-fg"> ▲ +13 The Moon and Sixpence
-
 </span><span class="ansi-green-fg"> ▲ +51 The Higher Power of Lucky
-
 </span><span class="ansi-green-fg"> ▲ +68 Looking Backward, 2000-1887
-
 </span><span class="ansi-green-fg"> ▲ +125 The Wings of the Dove
-
 </span><span class="ansi-red-fg"> ▼ -24 The Summer of the Swans
-
 </span><span class="ansi-red-fg"> ▼ -64 Dangerous Liaisons
-
 </span><span class="ansi-green-fg"> ▲ +14 Jurassic Park
-
 </span><span class="ansi-green-fg"> ▲ +85 The Absolutely True Diary of a Part-time Indian
-
 </span><span class="ansi-red-fg"> ▼ -1 The Grey King
-
 </span><span class="ansi-green-fg"> ▲ +62 The Leopard
-
 </span><span class="ansi-red-fg"> ▼ -14 The Mammoth Hunters
-
 </span><span class="ansi-green-fg"> ▲ +49 The Trumpet of the Swan
-
 </span><span class="ansi-green-fg"> ▲ +38 The Lucky One
-
 </span><span class="ansi-green-fg"> ▲ +56 These Happy Golden Years
-
 </span><span class="ansi-green-fg"> ▲ +56 Arrowsmith
-
 </span><span class="ansi-green-fg"> ▲ +59 Julie of the Wolves
-
 </span><span class="ansi-green-fg"> ▲ +23 The Screwtape Letters
-
 </span><span class="ansi-green-fg"> ▲ +380 The Fall
-
 </span><span class="ansi-green-fg"> ▲ +7 The No. 1 Ladies' Detective Agency
-
 </span><span class="ansi-red-fg"> ▼ -43 Worst Case
-
 </span><span class="ansi-green-fg"> ▲ +21 Lost Horizon
-
 </span><span class="ansi-green-fg"> ▲ +17 The Gunslinger
-
 </span><span class="ansi-green-fg"> ▲ +14 The Slave Dancer
-
 </span><span class="ansi-green-fg"> ▲ +34 Harry Potter and the Half-Blood Prince
-
 </span><span class="ansi-green-fg"> ▲ +21 Inkheart
-
 </span><span class="ansi-green-fg"> ▲ +56 Ramona and her Father
-
 </span><span class="ansi-green-fg"> ▲ +45 Inkspell
-
 </span><span class="ansi-green-fg"> ▲ +50 Ramona the Pest
-
 </span><span class="ansi-green-fg"> ▲ +85 Walk Two Moons
-
 </span><span class="ansi-red-fg"> ▼ -28 Miss Peregrine's Home for Peculiar Children
-
 </span><span class="ansi-green-fg"> ▲ +28 The Chocolate War
-
 </span><span class="ansi-green-fg"> ▲ +18 Sophie's Choice
-
 </span><span class="ansi-green-fg"> ▲ +95 Looking for Alaska
-
 </span><span class="ansi-green-fg"> ▲ +38 Breakfast at Tiffany's
-
 </span><span class="ansi-green-fg"> ▲ +18 The Razor's Edge
-
 </span><span class="ansi-red-fg"> ▼ -17 Dreamcatcher
-
 </span><span class="ansi-green-fg"> ▲ +180 Orlando
-
 </span><span class="ansi-green-fg"> ▲ +104 The Things they Carried
-
 </span><span class="ansi-green-fg"> ▲ +110 Little Town on the Prairie
-
 </span><span class="ansi-green-fg"> ▲ +3 Nights in Rodanthe
-
 </span><span class="ansi-green-fg"> ▲ +70 The Amber Spyglass
-
 </span><span class="ansi-green-fg"> ▲ +111 The Miraculous Journey of Edward Tulane
-
 </span><span class="ansi-green-fg"> ▲ +36 Flatland
-
 </span><span class="ansi-green-fg"> ▲ +250 Diary of a Wimpy Kid
-
 </span><span class="ansi-red-fg"> ▼ -3 The Memory Keeper's Daughter
-
 </span><span class="ansi-green-fg"> ▲ +35 The Wedding
-
 </span><span class="ansi-green-fg"> ▲ +31 Fried Green Tomatoes at the Whistle-Stop Cafe
-
 </span><span class="ansi-green-fg"> ▲ +17 The Cricket in Times Square
-
 </span><span class="ansi-green-fg"> ▲ +62 The Phantom Tollbooth
-
 </span><span class="ansi-green-fg"> ▲ +73 Rob Roy
-
 </span><span class="ansi-green-fg"> ▲ +8 The Death of Ivan Ilych
-
 </span><span class="ansi-red-fg"> ▼ -14 Alex Cross's Trial
-
 </span><span class="ansi-green-fg"> ▲ +435 Kenilworth
-
 </span><span class="ansi-green-fg"> ▲ +290 The Life and Opinions of Tristram Shandy
-
 </span><span class="ansi-green-fg"> ▲ +30 M.C. Higgins, The Great
-
 </span><span class="ansi-green-fg"> ▲ +51 Call It Courage
-
 </span><span class="ansi-green-fg"> ▲ +159 Go Set a Watchman
-
 </span><span class="ansi-green-fg"> ▲ +25 Bleachers
-
 </span><span class="ansi-green-fg"> ▲ +77 Elijah of Buxton
-
 </span><span class="ansi-red-fg"> ▼ -1 Swimsuit
-
 </span><span class="ansi-green-fg"> ▲ +63 Cat's Cradle
-
 </span><span class="ansi-green-fg"> ▲ +50 The Caine Mutiny
-
 </span><span class="ansi-green-fg"> ▲ +26 The Heart of the Matter
-
 </span><span class="ansi-green-fg"> ▲ +63 Harriet, the Spy
-
 </span><span class="ansi-green-fg"> ▲ +51 Darkness at Noon
-
 </span><span class="ansi-green-fg"> ▲ +78 A Prayer for Owen Meany
-
 </span><span class="ansi-green-fg"> ▲ +36 The God of Small Things
-
 </span><span class="ansi-green-fg"> ▲ +47 The Associate
-
 </span><span class="ansi-green-fg"> ▲ +78 The Shack
-
 </span><span class="ansi-green-fg"> ▲ +44 The Naked and the Dead
-
 </span><span class="ansi-green-fg"> ▲ +88 The Sea of Monsters
-
 </span><span class="ansi-green-fg"> ▲ +75 Stranger in a Strange Land
-
 </span><span class="ansi-green-fg"> ▲ +10 Vision in White
-
 </span><span class="ansi-green-fg"> ▲ +51 The Whipping Boy
-
 </span><span class="ansi-green-fg"> ▲ +41 Room
-
 </span><span class="ansi-green-fg"> ▲ +26 Deception Point
 </span></pre>
 </div>
 </div>
 </div>
-<div id="6ef71b2c" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="17">
+<div id="0c4786e0" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="17">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>top_5_comparison(<span class="st">"oclc_holdings_rank"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -3874,7 +2389,7 @@ PearsonRResult(statistic=np.float64(0.6985608812420623), pvalue=np.float64(1.116
 6                  5.0  </code></pre>
 </div>
 </div>
-<div id="508aef74" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="18">
+<div id="0cceef15" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;colab&quot;,&quot;value&quot;:{&quot;base_uri&quot;:&quot;https://localhost:8080/&quot;}}" data-execution_count="18">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a>df[<span class="st">'points_moved'</span>].mean()</span>
@@ -4072,16 +2587,16 @@ $(document).ready(function () {
     }
     function toggleCodeHandler(show) {
       return function(e) {
-        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
-        for (let i=0; i<detailsSrc.length; i++) {
-          const details = detailsSrc[i].parentElement;
+        const cellDetails = window.document.querySelectorAll(".cell details.code-fold");
+        for (let i=0; i<cellDetails.length; i++) {
+          const details = cellDetails[i];
           if (show) {
             details.open = true;
           } else {
             details.removeAttribute("open");
           }
         }
-        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
+        const cellCodeDivs = window.document.querySelectorAll(".cell div.sourceCode.cell-code");
         const fromCls = show ? "hidden" : "unhidden";
         const toCls = show ? "unhidden" : "hidden";
         for (let i=0; i<cellCodeDivs.length; i++) {
@@ -4109,7 +2624,8 @@ $(document).ready(function () {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -4118,8 +2634,69 @@ $(document).ready(function () {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -4133,6 +2710,7 @@ $(document).ready(function () {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -4295,44 +2873,54 @@ $(document).ready(function () {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -4430,6 +3018,9 @@ $(document).ready(function () {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb33" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Top 500 Novels Metadata Analysis"</span></span>
