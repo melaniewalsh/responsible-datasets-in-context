@@ -1,5 +1,4 @@
 ---
-
 title: "Responsible Datasets in Context: Curated Resources for More Ethical, Humanistic Data Education"
 tags:
   - Data
@@ -29,7 +28,6 @@ affiliations:
     index: 5
 date: 4 March 2025
 bibliography: paper.bib
-
 ---
 
 # Summary
